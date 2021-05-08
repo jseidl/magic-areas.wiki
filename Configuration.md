@@ -7,6 +7,7 @@ _All configuration must be done through the UI. YAML configuration is deprecated
 * `Icon`: Icon for the area's presence binary sensor.
 * `Update Interval`: Interval for checking missed events (default: `60`)
 * `Clear Timeout`: How long since last presence event should it wait before clearing the area (default: `60`)
+* `Type`: Area type (interior/exterior)
 
 ### Including / Excluding entities
 * `Include Entities`: Extra entities to consider for this area (for when they can't be tied to an area in Home Assistant)
@@ -18,7 +19,6 @@ _All configuration must be done through the UI. YAML configuration is deprecated
 * `Sleep Entity`: Entity used to track area sleep state
 * `Sleep State`: State of sleep entity which represents `on`/`sleeping` (default: `on`)
 * `Sleep Timeout`: How long since last presence event should it wait before clearing the area when on sleep mode (default: `60`)
-* `Type`: Area type (interior/exterior)
 
 ## Feature-specific configuration
 
