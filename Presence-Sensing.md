@@ -1,5 +1,3 @@
-# Presence Sensing
-
 Magic Areas works by triggering Events whenever it senses a change in the presence withing a given area. Different platforms are used to sense presence (see below) in different ways but all boils down to the states given out by those platforms.
 
 ## Supported presence sources
@@ -30,7 +28,7 @@ Those states can be configured on the UI to support additional states.
 
 Those device classes can be configured on the UI to support additional ones to fit your need. For example you might want to have `door` device class to indicate presence, as I do for my kitchen-to-garage door.
 
-## Known limitations
+# Known limitations
 
 We cannot reliably decide if a `switch` entity or other sensors can be used for presence sensing but nothing stops you from using [Template Binary Sensors](https://www.home-assistant.io/integrations/template). 
 
