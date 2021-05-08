@@ -5,4 +5,4 @@ Health sensors are a form of [[aggregate|Aggregation]] sensor but combining the 
 * `problem`
 * `safety` 
 
-This feature is useful for tracking issues within a given area. (Exterior/Interior/Global meta-areas also support it)
+This feature is useful for tracking issues within a given area. (Exterior/Interior/Global [[meta-areas|Meta-Areas]] also support it)
