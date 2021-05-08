@@ -8,6 +8,7 @@
 🪄 How-To
 * [[Installation|Installation]]
 * [[Getting Started|Getting-Started]]
+* [[Troubleshooting|Troubleshooting]]
 
 ✨ Features
 * [[Light Groups|Light-Groups]]
