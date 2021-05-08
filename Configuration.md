@@ -3,12 +3,14 @@ _All configuration must be done through the UI. YAML configuration is deprecated
 ## Area configuration parameters
 
 * `Features`: Select features to enable
-* `Include Entities`: Extra entities to consider for this area (for when they can't be tied to an area in Home Assistant)
-* `Exclude Entities`: Entities to ignore throughout Magic Areas for this area
 * `Presence Sensor Device Class`: Device classes of sensors to be considered presence sensors (default: `presence`, `occupancy`, `motion`)
 * `Icon`: Icon for the area's presence binary sensor.
 * `Update Interval`: Interval for checking missed events (default: `60`)
 * `Clear Timeout`: How long since last presence event should it wait before clearing the area (default: `60`)
+
+### Including / Excluding entities
+* `Include Entities`: Extra entities to consider for this area (for when they can't be tied to an area in Home Assistant)
+* `Exclude Entities`: Entities to ignore throughout Magic Areas for this area
 
 ### Secondary-state configuration
 * `Night Entity`: Entity used to track area night state
