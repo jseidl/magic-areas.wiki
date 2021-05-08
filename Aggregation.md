@@ -10,4 +10,5 @@ The feature has an `Aggregate Min Entities` parameter (defaulted to `2`) which w
 * Binary Sensor: If one of the entities is `on`, then the aggregate is `on`. Aggregate will be `off` if all entities are `off`.
 * Sensor: All values will be mean averages, except for `power`, `current` and `energy` which will be sums.
 
-## Using aggregates as aliases
+## Tips
+* Aggregates are great for aliasing sensors so you don't have to reference individual sensors in automations by using the aggregates instead.
