@@ -1,4 +1,4 @@
-If you've followed our [[installation instructions|Installation]] nad our [[getting started guide|Getting-Started]], you shouldn't have any issues but I understand sometimes things can go sideways.
+If you've followed our [[installation instructions|Installation]] and our [[getting started guide|Getting-Started]], you shouldn't have any issues but I understand sometimes things can go sideways.
 
 ## Enabling logging
 
