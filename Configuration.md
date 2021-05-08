@@ -12,9 +12,9 @@ _All configuration must be done through the UI. YAML configuration is deprecated
 
 ### Secondary-state configuration
 * `Night Entity`: Entity used to track area night state
-* `Night State`: State of night entity
+* `Night State`: State of night entity which represents `on`/`night`
 * `Sleep Entity`: Entity used to track area sleep state
-* `Sleep State`: State of sleep entity
+* `Sleep State`: State of sleep entity which represents `on`/`sleeping`
 * `Sleep Timeout`: How long since last presence event should it wait before clearing the area when on sleep mode
 * `Type`: Area type (interior/exterior)
 
