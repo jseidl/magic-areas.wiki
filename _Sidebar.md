@@ -1,5 +1,5 @@
-### Magic Areas Documentation
----
+## Magic Areas Documentation
+
 📚 Concepts
 * Presence Sensing
 * Area State
