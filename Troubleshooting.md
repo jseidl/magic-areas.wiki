@@ -1,0 +1,31 @@
+If you've followed our [[installation instructions|Installation]] nad our [[getting started guide|Getting-Started]], you shouldn't have any issues but I understand sometimes things can go sideways.
+
+## Enabling logging
+
+First of all, make sure to enable at least `info` level (`debug` can be very noisy, only enable as a last-resort) logging by adding the following to your `configuration.yaml`. 
+
+
+```yaml
+logger:
+    default: warning
+    logs:
+        custom_components.magic_areas: debug
+```
+
+Usually the log messages are pretty forward towards what your issue is.
+
+## Common issues
+
+### Entity not being added to the area
+
+If an entity fails to be added to an area, view the entity on `Developer Tools` or via the `Entity filter` menu.
+
+Make sure the entity:
+* Is one of the [[supported platforms|Presence-Sensing#supported-presence-sources]]
+* (If `binary_sensor`) Has a `device_class` within the [[presence sensor device classes|Configuration#area-configuration-parameters]]
+* Entity is added to the given area on Home Assistant
+
+
+
+## If everything else fails
+Go ahead and [open us a ticket](https://github.com/jseidl/hass-magic_areas/issues)! Make sure to include the relevant part of your logs and a full description of the situation.
