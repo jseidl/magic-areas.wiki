@@ -4,6 +4,7 @@
 * [[Presence Sensing|Presence-Sensing]]
 * [[Area State|Area-State]]
 * [[Events|Events]]
+* [[Meta Areas|Meta-Areas]]
 
 🪄 How-To
 * [[Installation|Installation]]
