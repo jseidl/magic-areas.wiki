@@ -1,19 +1,20 @@
 ## Magic Areas Documentation
 
 📚 Concepts
-* Presence Sensing
-* Area State
-* Events
+* [[Presence Sensing|Presence-Sensing]]
+* [[Area State|Area-State]]
+* [[Events|Events]]
 
 🪄 How-To
-* Installation
-* Getting Started
+* [[Installation|Installation]]
+* [[Getting Started|Getting-Started]]
 
 ✨ Features
-* Light Groups
-* Light Control
-* Climate Control
-* Media Control
-* Aggregation
-* Health Sensors
-* Area-Aware Media Player
+* [[Light Groups|Light-Groups]]
+* [[Cover Groups|Cover-Groups]]
+* [[Light Control|Light-Control]]
+* [[Climate Control|Climate-Control]]
+* [[Media Control|Media-Control]]
+* [[Aggregation|Aggregation]]
+* [[Health Sensors|Health-Sensors]]
+* [[Area-Aware Media Player|Area-Aware-Media-Player]]
