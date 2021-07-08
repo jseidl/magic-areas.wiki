@@ -12,7 +12,7 @@
 * [[Configuration|Configuration]]
 * [[Troubleshooting|Troubleshooting]]
 
-✨ Features
+✨ Features ([[view all|Features]])
 * [[Light Groups|Light-Groups]]
 * [[Cover Groups|Cover-Groups]]
 * [[Light Control|Light-Control]]
