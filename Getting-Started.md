@@ -18,9 +18,9 @@ In case you don't want an entity to be used for [[presence sensing|Presence-Sens
 
 _NOTE: This will include/exclude the entities from Magic Areas as a whole. There's no way to include/exclude for a specific feature._
 
-## Defining `night` and `sleep` entities
+## Configuring features
 
-Magic Area's [[light control|Light-Control]] feature can be better tuned if you set those entities. Those can be set by specifying `Night Entity` and `Sleep Entity` respectively. If those entities don't follow a regular `on`/`off` state, you can override the `on` state on `Night State`/`Sleep State`. Everything not-`on` will be considered `off`.
+Magic Areas has a bunch of different features. After going through the default area options, users are presented with a feature selector and the configuration options for those features are presented in the next configuration steps.
 
 ## Someting is wrong?
 
