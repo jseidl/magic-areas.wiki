@@ -15,7 +15,6 @@
 ✨ Features ([[view all|Features]])
 * [[Light Groups|Light-Groups]]
 * [[Cover Groups|Cover-Groups]]
-* [[Light Control|Light-Control]]
 * [[Climate Control|Climate-Control]]
 * [[Media Control|Media-Control]]
 * [[Aggregation|Aggregation]]
