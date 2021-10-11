@@ -16,7 +16,7 @@
 * [[Light Groups|Light-Groups]]
 * [[Cover Groups|Cover-Groups]]
 * [[Climate Groups|Climate-Groups]]
-* [[Media Control|Media-Control]]
+* [[Media Player Groups|Media-Player-Groups]]
 * [[Aggregation|Aggregation]]
 * [[Health Sensors|Health-Sensors]]
 * [[Area-Aware Media Player|Area-Aware-Media-Player]]
