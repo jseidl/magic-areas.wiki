@@ -10,6 +10,4 @@ As a result, you can also listen for these events on your automations if want to
 Current events fired by Magic Areas are:
 * `EVENT_MAGICAREAS_STARTED`: Magic Areas fully loaded
 * `EVENT_MAGICAREAS_READY`: All areas are ready but features are not yet loaded (used internally to know when to load features)
-* `EVENT_MAGICAREAS_STATE_PRESENCE`: When `presence` state changes
-* `EVENT_MAGICAREAS_STATE_DARK`: When `dark` state changes
-* `EVENT_MAGICAREAS_STATE_DND`: When `do_not_disturb` state changes
+* `EVENT_MAGICAREAS_AREA_STATE_CHANGED `: When `presence` or `secondary_states` state changes
