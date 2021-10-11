@@ -22,15 +22,6 @@ _All configuration must be done through the UI. YAML configuration is deprecated
 
 ## Feature-specific configuration
 
-### [[Light Control|Light-Control]]
-* `Main Lights`: Main lights (Leave blank for all area lights)
-* `Sleep Lights`: Sleep lights
-
-### [[Area-Aware Media Player|Area-Aware-Media-Player]]
-* `Notification Devices`: Media Player devices used for broadcasting through Area-Aware Media Player
-* `Notify On Sleep`: Allow notification devices in this area to play notifications when on sleep mode (default: `false`)
-
-### [[Aggregation|Aggregation]]
-* `Aggregates Min Entities`: Minimum number of entities of the same device class required to create aggregates. (default: `2`)
+See each feature wiki page for their configuration options.
 
 
