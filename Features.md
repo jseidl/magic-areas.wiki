@@ -1,10 +1,9 @@
 Magic Areas can do a lot more than [[presence sensing|Presence-Sensing]]! Check out all of the features!
 
 # ✨ Feature List
-* [[Light Groups|Light-Groups]]: Creates a [light group](https://www.home-assistant.io/integrations/light.group/) for each of your areas with all the `light` entities assigned to that area.
+* [[Light Groups|Light-Groups]]: Creates a [light group](https://www.home-assistant.io/integrations/light.group/) for each of your areas with all the `light` entities assigned to that area and controls lights according to an area's state.
 * [[Cover Groups|Cover-Groups]]: Creates a [cover group](https://www.home-assistant.io/integrations/cover.group/) for each of your areas with all the `cover` entities assigned to that area.
-* [[Light Control|Light-Control]]: Automatically turns your lights on/off based on your area's presence state
-* [[Climate Group|Climate-Group]]: Groups and automatically turns your climate devices on/off based on your area's presence state
+* [[Climate Group|Climate-Groups]]: Groups and automatically turns your climate devices on/off based on your area's presence state
 * [[Media Player Groups|Media-Player-Groups]]: Creates a [media player group](https://www.home-assistant.io/integrations/media_player.group/) for each of your areas with all the `media_player` entities assigned to that area.
 * [[Aggregation|Aggregation]]: Create aggregate sensors for sensors in a given area based on their `device_class`. (Works for `sensor` and `binary_sensor`)
 * [[Health Sensors|Health-Sensors]]: Create health sensors for an area that is connected to any hazardous sensor in that same area (leaks, gas, smoke)
