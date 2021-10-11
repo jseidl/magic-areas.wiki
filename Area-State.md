@@ -13,9 +13,12 @@ _(*) Note: MagicAreas only scans the area registry during load. If you make chan
 Magic Areas track other states related to the area apart of the main _presence_ state. Those states are tracked by tracking specific entities (configurable) and our different [[features|Features]] listen to those states.
 
 The secondary states are:
-* `night`: Tracked by `Night Entity` and `Night State` parameters _(This is going to be changed into `dark` on 3.0.0)_
-* `sleep`: Tracked by `Sleep Entity` and `Sleep State` parameters _(This is going to be changed into `do_not_disturb` on 3.0.0)_
+* `dark`: Tracked by `Dark Entity` and `Dark State` parameters 
+* `sleep`: Tracked by `Sleep Entity` and `Sleep State` parameters
+* `accented`: Tracked by `Accent Entity` and `Accent State` parameters
+* `extended`: When occupied for more than `Extended Time` seconds
 
 ### Secondary state usage on features
-* [[Light Control|Light-Control]] currently considers `night` and `sleep` states to decide whether to turn lights on and which lights to turn on.
-* [[Area-Aware Media Player|Area-Aware-Media-Player]] will not play media on areas which are on the `sleep` state.
+* [[Light Groups|Light-Groups]] currently considers all secondary states to decide whether to turn lights on and which lights to turn on.
+* [[Climate Groups|Climate-Groups]] supports turning climate devices `on` when area is occupied or only when it enters the `extended` state (default)
+* [[Area-Aware Media Player|Area-Aware-Media-Player]] will not play media on areas which are on selected secondary states.
