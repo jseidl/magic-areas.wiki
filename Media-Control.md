@@ -1,5 +1,3 @@
-This is a very simple feature that will turn off `media_player` devices when an area is clear. 
+This feature automatically creates [media player groups](https://www.home-assistant.io/integrations/media_player.group/) for an area with all the `media_player` entities for that area.
 
-Since `media_player` is one of the default [[presence sources|Presence-Sensing#supported-presence-sources]], area will not be cleared if the `media_player` state is `playing` or `on`, thus the `media_player` will never be turned off.
-
-> This feature is kinda broken currently as it deadlocks itself. Needs to consider a configurable set of states in order to prevent this (e.g. only consider `playing` and not `on`/`idle`).
+This feature will not create a group if there are no `media_player` entities in the area.
