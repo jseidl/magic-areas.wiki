@@ -1,6 +1,6 @@
-This feature will control your `climate` devices according to the [[presence status|Area-State]].
+This feature automatically creates [climate groups](https://github.com/daenny/climate_group) for an area with all the `cover` entities for that area.
 
-If an area has `climate` devices, all of them will be controlled by this feature.
+This feature will not create a group if there are no `climate` entities in the area.
 
 ## Integrating with non-smart fans
 
