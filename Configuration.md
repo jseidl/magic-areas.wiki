@@ -14,11 +14,15 @@ _All configuration must be done through the UI. YAML configuration is deprecated
 * `Exclude Entities`: Entities to ignore throughout Magic Areas for this area
 
 ### Secondary-state configuration
-* `Night Entity`: Entity used to track area night state
-* `Night State`: State of night entity which represents `on`/`night` (default: `on`)
+* `Dark Entity`: Entity used to track when area is dark
+* `Dark State`: State of dark entity which represents `on`/`dark` (default: `on`)
 * `Sleep Entity`: Entity used to track area sleep state
 * `Sleep State`: State of sleep entity which represents `on`/`sleeping` (default: `on`)
 * `Sleep Timeout`: How long since last presence event should it wait before clearing the area when on sleep mode (default: `60`)
+* `Accented Entity`: Entity used to track when area is accented
+* `Accented State`: State of dark entity which represents `on`/`accented` (default: `on`)
+* `Extended Time`: How long after being occupied this area will be marked as `extended`
+* `Extended Timeout`: How long since last presence event should it wait before clearing the area when on extended mode (default: `300`)
 
 ## Feature-specific configuration
 
