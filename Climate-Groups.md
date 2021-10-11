@@ -2,6 +2,8 @@ This feature automatically creates [climate groups](https://github.com/daenny/cl
 
 This feature will not create a group if there are no `climate` entities in the area.
 
+> `unit_of_measurement` of the created climate groups will be pulled from your Home Assistant configuration for temperature units
+
 # Automatic behavior
 
 Climate groups will automatically turn on when area enters the configured state (default: `extended`) and turn off when the area is clear.
