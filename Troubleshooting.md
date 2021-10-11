@@ -12,7 +12,7 @@ logger:
         custom_components.magic_areas: debug
 ```
 
-If you know which feature you're debugging, you can specify which platform you want to log (e.g. `media_player` for Media Player Groups / Area-Aware Media Player):
+If you know which feature you're debugging, you can specify which platform you want to log (e.g. `media_player` for [[Media Player Groups|Media-Player-Groups]] / [[Area-Aware Media Player|Area-Aware-Media-Player]]):
 
 ```yaml
 logger:
