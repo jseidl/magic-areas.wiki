@@ -19,4 +19,5 @@
 * [[Media Player Groups|Media-Player-Groups]]
 * [[Aggregation|Aggregation]]
 * [[Health Sensors|Health-Sensors]]
+* [[Presence Hold|Presence-Hold]]
 * [[Area-Aware Media Player|Area-Aware-Media-Player]]
