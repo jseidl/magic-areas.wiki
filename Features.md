@@ -7,4 +7,5 @@ Magic Areas can do a lot more than [[presence sensing|Presence-Sensing]]! Check 
 * [[Media Player Groups|Media-Player-Groups]]: Creates a [media player group](https://www.home-assistant.io/integrations/media_player.group/) for each of your areas with all the `media_player` entities assigned to that area.
 * [[Aggregation|Aggregation]]: Create aggregate sensors for sensors in a given area based on their `device_class`. (Works for `sensor` and `binary_sensor`)
 * [[Health Sensors|Health-Sensors]]: Create health sensors for an area that is connected to any hazardous sensor in that same area (leaks, gas, smoke)
+* * [[Presence Hold|Presence-Hold]]: Creates a `switch` to manually override the presence state of the room (to `occupied`)
 * [[Area-Aware Media Player|Area-Aware-Media-Player]]: Creates a virtual media player that will forward `play` events to `media_player`s in every occupied area. Useful for notifications.
