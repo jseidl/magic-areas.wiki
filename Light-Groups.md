@@ -46,3 +46,9 @@ As you can see on the table above, area going `clear` will turn off **ALL** ligh
 _Secondary Light Groups_ can be tied to specific `secondary states`. Lights will only be turned on if the area has that configured secondary state. If the area loses the secondary state, the light group will turn off.
 
 > If you don't want your light groups tied to `occupied` state to turn off when the area goes into `extended` state, you have it to define both states for that group.
+
+### When `$light_group` should be controlled
+
+You may either want the _Secondary Light Group_ to be controlled only when an area changes from `clear` to `occupied` (`occupancy`) or whenever that secondary state changes (`state`). 
+
+For example, you may want that your `extended` lights change whenever that state changes but you also may want your `sleep` lights to only change when you first enter the room, not when the state changes.
