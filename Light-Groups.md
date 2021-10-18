@@ -13,3 +13,36 @@ Light Groups allows you to classify your lights into different predefined groups
 * Sleep Lights (a.k.a. Night Lights)
 
 The groups above that have lights defined will also have [light groups](https://www.home-assistant.io/integrations/light.group/) created for those in Home Assistant. These groups can be tied to an Areas' [[secondary states|Area-State#secondary-states]] so they turn on and off according to those states.
+
+> Automatic turning on and off of lights require that you select `Enable automatic control` in the feature options.
+
+# Automatic Control
+
+Automatic Control will automatically turn lights on or off depending on the areas' `state` (`occupied`/`clear`) or `secondary_state` (`extended`,`accented` etc). 
+
+## `Dark` state
+
+If you have a `dark` secondary state configured, lights will only be turned on when dark. If you don't, lights will turn on all the time the area is `occupied`.
+
+> If an area enters the `dark` secondary state while it's occupied, lights will turn on.
+
+### Dark state behavior matrix
+
+| Area State | Dark state set | Dark state | Lights |
+| ------------- | ------------- | ------------- | ------------- |
+| occupied | no | n/a | turn on |
+| occupied | yes | off | no-op |
+| occupied | yes | on | turn on |
+| clear | no | n/a | turn off |
+| clear | yes | off | turn off |
+| clear | yes | on | turn off |
+
+## Automatically turning off the lights
+
+As you can see on the table above, area going `clear` will turn off **ALL** lights independently of secondary state. If you do not want lights to be turned `off`, disable _Automatic Control_.
+
+## Secondary Light Group control
+
+_Secondary Light Groups_ can be tied to specific `secondary states`. Lights will only be turned on if the area has that configured secondary state. If the area loses the secondary state, the light group will turn off.
+
+> If you don't want your light groups tied to `occupied` state to turn off when the area goes into `extended` state, you have it to define both states for that group.
