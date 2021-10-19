@@ -55,4 +55,4 @@ For example, you may want that your `extended` lights change whenever that state
 
 ## Brightness/Color temperature control
 
-_Automatic Control_ **does NOT control** anything other than turning on or off the lights. We prefer to leave this job to other integrations such as [[Adaptive Lighting|https://github.com/basnijholt/adaptive-lighting/]] or [[Circadian Lighting|https://github.com/claytonjn/hass-circadian_lighting]].
+_Automatic Control_ **does NOT control** anything other than turning on or off the lights. There are integrations that does this job very well such as [[Adaptive Lighting|https://github.com/basnijholt/adaptive-lighting/]] or [[Circadian Lighting|https://github.com/claytonjn/hass-circadian_lighting]], so that's left out intentionally by design.
