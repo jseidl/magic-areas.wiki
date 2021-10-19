@@ -52,3 +52,7 @@ _Secondary Light Groups_ can be tied to specific `secondary states`. Lights will
 You may either want the _Secondary Light Group_ to be controlled only when an area changes from `clear` to `occupied` (`occupancy`) or whenever that secondary state changes (`state`). 
 
 For example, you may want that your `extended` lights change whenever that state changes but you also may want your `sleep` lights to only change when you first enter the room, not when the state changes.
+
+## Brightness/Color temperature control
+
+_Automatic Control_ **does NOT control** anything other than turning on or off the lights. We prefer to leave this job to other integrations such as [[Adaptive Lighting|https://github.com/basnijholt/adaptive-lighting/]] or [[Circadian Lighting|https://github.com/claytonjn/hass-circadian_lighting]].
