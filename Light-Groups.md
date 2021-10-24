@@ -45,6 +45,12 @@ As you can see on the table above, area going `clear` will turn off **ALL** ligh
 
 _Secondary Light Groups_ can be tied to specific `secondary states`. Lights will only be turned on if the area has that configured secondary state. If the area loses the secondary state, the light group will turn off.
 
+### States which `$light_group` should turn on
+
+Here you can select which area states (either the primary `occupied` or any of the secondary ones) which this light will be tied to.
+
+Light group categories (Overhead, Task, Sleep, Accent) are **NOT** tied to any area state. "Sleep Lights" are not tied to the "sleep" state despite the name. You can tie any category to any state. In order to have any category to be your sleep lights, for example, you have to select the "sleep" state on the this configuration parameter.
+
 > If you don't want your light groups tied to `occupied` state to turn off when the area goes into `extended` state, you have it to define both states for that group.
 
 ### When `$light_group` should be controlled
