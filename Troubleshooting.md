@@ -21,6 +21,22 @@ logger:
         custom_components.magic_areas.media_player: debug
 ```
 
+If you're trying to debug loading issues, then it's better to enable debug globally then disable on all components
+```yaml
+logger:
+  default: warn
+  logs:
+    custom_components.magic_areas: debug
+    custom_components.magic_areas.base: warn
+    custom_components.magic_areas.binary_sensor: warn
+    custom_components.magic_areas.light: warn
+    custom_components.magic_areas.climate: warn
+    custom_components.magic_areas.media_player: warn
+    custom_components.magic_areas.sensor: warn
+    custom_components.magic_areas.switch: warn
+    custom_components.magic_areas.cover: warn
+    custom_components.magic_areas.config_flow: warn
+```
 Usually the log messages are pretty forward towards what your issue is.
 
 ## Common issues
