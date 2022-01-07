@@ -14,7 +14,7 @@ Light Groups allows you to classify your lights into different predefined groups
 
 The groups above that have lights defined will also have [light groups](https://www.home-assistant.io/integrations/light.group/) created for those in Home Assistant. These groups can be tied to an Areas' [[secondary states|Area-State#secondary-states]] so they turn on and off according to those states.
 
-> Automatic turning on and off of lights require that you select `Enable automatic control` in the feature options.
+> Automatic turning on and off of lights require that you turn on the switch entity named `Light Control ($Area)` for the respective area (created by the integration).
 
 # Automatic Control
 
