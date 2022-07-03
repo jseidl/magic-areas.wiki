@@ -2,6 +2,8 @@ Magic Areas doesn't follow the convention way of being added through the UI. Ins
 
 Given that, removing Magic Areas requires you to:
 
+>⚠️ Steps below are required to be executed in this exact order
+
 - Delete all Magic Areas entries from the `Integrations UI`
   - Select the Magic Area entry
   - Click the options (three dots) and choose Delete.
