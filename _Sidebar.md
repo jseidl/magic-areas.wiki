@@ -22,3 +22,7 @@
 * [[Health Sensors|Health-Sensors]]
 * [[Presence Hold|Presence-Hold]]
 * [[Area-Aware Media Player|Area-Aware-Media-Player]]
+
+📒 Cookbooks (coming soon...)
+* Controlling lights' brightness 
+* Automatic Turning on Fans
