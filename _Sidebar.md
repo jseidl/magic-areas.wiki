@@ -26,3 +26,4 @@
 📒 Cookbooks (coming soon...)
 * Controlling lights' brightness 
 * Automatic Turning on Fans
+* Magic Areas and Alarmo
