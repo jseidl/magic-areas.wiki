@@ -22,7 +22,7 @@ Overhead lights usually are the main lights for a room.
 
 ## Task Lights
 
-[Task lights](https://en.wikipedia.org/wiki/Task_lighting) are lights often used to increase illuminance while performing some task.
+[Task lights](https://en.wikipedia.org/wiki/Task_lighting) are lights often used to increase illuminance while performing some task, like a desk light or a floor lamp.
 
 ## Secondary light groups
 
