@@ -21,4 +21,4 @@ The secondary states are:
 ### Secondary state usage on features
 * [[Light Groups|Light-Groups]] currently considers all secondary states to decide whether to turn lights on and which lights to turn on.
 * [[Climate Groups|Climate-Groups]] supports turning climate devices `on` when area is occupied or only when it enters the `extended` state (default)
-* [[Area-Aware Media Player|Area-Aware-Media-Player]] will not play media on areas which are **not** on selected secondary states.
+* [[Area-Aware Media Player|Area-Aware-Media-Player]] will only play media on areas which are on the selected secondary states.
