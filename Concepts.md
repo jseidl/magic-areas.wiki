@@ -4,3 +4,4 @@ Confused about how Magic Areas works? Check out all of our concepts below! These
 * [[Presence Sensing|Presence-Sensing]]
 * [[Area State|Area-State]]
 * [[Events|Events]]
+* [[Meta Areas|Meta-Areas]]
