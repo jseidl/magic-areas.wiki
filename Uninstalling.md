@@ -6,7 +6,7 @@ Given that, removing Magic Areas requires you to:
 
 - Delete all Magic Areas entries from the `Integrations UI`
   - Select the Magic Area entry
-  - Click the options (three dots) and choose Delete.
+  - Click the options (three dots) and choose `Delete`.
 - Remove `magic_areas:` from your `configuration.yaml`
   - (if using HACS) Uninstall from HACS
   - (if not) Remove the `magic_areas` folder from your `config/custom_components` folder
