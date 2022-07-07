@@ -30,9 +30,9 @@ Those device classes can be configured on the UI to support additional ones to f
 
 # Known limitations
 
-We cannot reliably decide if a `switch` entity or other sensors can be used for presence sensing but nothing stops you from using [Template Binary Sensors](https://www.home-assistant.io/integrations/template). 
+We cannot reliably decide if a `switch` entity or other sensors can be used for presence sensing but nothing stops you from using [Template Binary Sensors](https://www.home-assistant.io/integrations/template) or [Switch as X](https://www.home-assistant.io/integrations/switch_as_x/). 
 
 Here's a few ideas:
-* Using power consumption of a `power` sensor within a threshold (I use this for TV, workstation monitors, treadmill and others)
+* Using power consumption of a `power` sensor within a threshold (I use this for TV, workstation monitors, treadmill and others) with a Template Binary Sensor
 * Using the state of a `switch`
 * Pairing with [Room Assistant](https://www.room-assistant.io/) sensor depending on which room it has on its state
