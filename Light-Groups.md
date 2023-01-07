@@ -42,7 +42,7 @@ If you have a `dark` secondary state configured, lights will only be turned on w
 
 ### Dark state behavior matrix
 
-| Area State | Dark state set | Dark state | Lights |
+| Area State | Are dark entity and state configured? | Dark entity state | Lights should... |
 | ------------- | ------------- | ------------- | ------------- |
 | occupied | no | n/a | turn on |
 | occupied | yes | off | no-op |
