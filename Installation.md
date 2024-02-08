@@ -1,3 +1,5 @@
+> This wiki is for version `>=3.1.0`. For previous versions please check [here](https://github.com/jseidl/hass-magic_areas/wiki/Installation/625d2876a814a16f6b63a444d9b2b61819c1255e).
+
 Magic Areas can be installed manually or through HACS.
 
 ### HACS
