@@ -10,7 +10,14 @@ Copy `custom_components/magic_areas` folder into your Home Assistant's `custom_c
 
 ## Setting it Up
 
-Everything will be configured using the `Integrations` UI on Home Assistant. Go to `Integrations`, click the `Add` button and search for `Magic Areas`. Select your desired area and submit. The entry will be created on your `Integrations` page where you can proceed to configure it by clicking the `Configure` button next to the entry.
+Everything will be configured using the `Integrations` UI on Home Assistant. 
+
+* Go to `Integrations`
+* Click the `Add` button
+* Search for `Magic Areas`
+* Select your desired area and submit. 
+
+The entry will be created on your `Integrations` page where you can proceed to [[configure it|Configuration]] by clicking the `Configure` button next to the entry.
 
 ## Debugging your installation
 
