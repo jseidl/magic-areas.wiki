@@ -2,9 +2,7 @@ You [[have installed|Installation]] Magic Areas and are ready to start fiddling!
 
 ## Creating Areas
 
-Since before Magic Areas you might have not given Home Assistant's areas enough attention, now it's the time to figure out all the areas you have in your home and start creating them in Home Assistant. After you're done with that, restart Home Assistant and Magic Areas will pick up your new areas.
-
-> You don't need to add the integration over the UI. Once you add `magic_areas:` to your `configuration.yaml` file, Magic Areas will load and auto-add all area instances to your Home Assistant. If you ever want to fully reset an area, just delete the corresponding Magic Area through the UI and restart.
+Since before Magic Areas you might have not given Home Assistant's areas enough attention, now it's the time to figure out all the areas you have in your home and start creating them in Home Assistant. After you're done with that, go to your `Integration` pages and add another `Magic Area` entry for the corresponding area.
 
 ## Configuring areas
 
