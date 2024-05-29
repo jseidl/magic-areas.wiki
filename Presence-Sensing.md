@@ -19,8 +19,6 @@ For example, it assumes:
 * `home`
 * `playing`
 
-Those states can be configured on the UI to support additional states.
-
 ## Default Binary Sensor device classes
 * `presence`
 * `motion`
