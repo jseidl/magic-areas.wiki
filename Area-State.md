@@ -13,9 +13,9 @@ _(*) Note: MagicAreas only scans the area registry during load. If you make chan
 Magic Areas track other states related to the area apart of the main _presence_ state. Those states are tracked by tracking specific entities (configurable) and our different [[features|Features]] listen to those states.
 
 The secondary states are:
-* `dark`: Tracked by `Dark Entity` and `Dark State` parameters 
-* `sleep`: Tracked by `Sleep Entity` and `Sleep State` parameters
-* `accented`: Tracked by `Accent Entity` and `Accent State` parameters
+* `dark`: Tracked by `Area Light Sensor`
+* `sleep`: Tracked by `Sleep Entity`
+* `accented`: Tracked by `Accent Entity`
 * `extended`: When occupied for more than `Extended Time` seconds
 
 ### Secondary state usage on features
