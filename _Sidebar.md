@@ -23,7 +23,5 @@
 * [[Presence Hold|Presence-Hold]]
 * [[Area-Aware Media Player|Area-Aware-Media-Player]]
 
-📒 Cookbooks (coming soon...)
-* Controlling lights' brightness 
-* Automatic Turning on Fans
-* Magic Areas and Alarmo
+📒 Cookbooks
+* [[Magic Areas in every room|Magic-Areas-in-every-room]]
