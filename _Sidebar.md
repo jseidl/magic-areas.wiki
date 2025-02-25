@@ -9,7 +9,6 @@
 🪄 How-To
 * [[Installation|Installation]]
 * [[Getting Started|Getting-Started]]
-* [[Configuration|Configuration]]
 * [[Troubleshooting|Troubleshooting]]
 
 ✨ Features ([[view all|Features]])
