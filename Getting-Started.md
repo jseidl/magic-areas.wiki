@@ -6,7 +6,7 @@ Since before Magic Areas you might have not given Home Assistant's areas enough 
 
 ## Configuring areas
 
-See [[configuration|Configuration]] for a full list of configuration options or check each of the [[features|Features]] documentation for feature-specific configuration.
+After creating the Magic Area entry for an area, go to the Magic Areas integration page in Home Assistant's settings and click "Configure" next to the entry. All configuration is done through this UI and all fields have descriptions explaining what they mean. If you're having trouble understanding what they mean or how they work, hop on our [Discord server](https://discord.gg/tvaS4BG5) for help.
 
 ## Including and excluding entities
 
@@ -18,8 +18,8 @@ _NOTE: This will include/exclude the entities from Magic Areas as a whole. There
 
 ## Configuring features
 
-Magic Areas has a bunch of different features. After going through the default area options, users are presented with a feature selector and the configuration options for those features are presented in the next configuration steps.
+Magic Areas has a bunch of different features. After going through the default area options, users are presented with a feature selector and the configuration options for those features are presented in the next configuration steps. As usual, all options have descriptions.
 
-## Someting is wrong?
+## Something is wrong?
 
-Check out our [[troubleshooting guide|Troubleshooting]] and if that doesn't works, [open us a ticket](https://github.com/jseidl/hass-magic_areas/issues)!
+Check out our [[troubleshooting guide|Troubleshooting]] and if that doesn't works, [open us a ticket](https://github.com/jseidl/hass-magic_areas/issues) or join us at our [Discord server](https://discord.gg/tvaS4BG5)!
