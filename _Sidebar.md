@@ -11,7 +11,6 @@
 * [[Getting Started|Getting-Started]]
 * [[Configuration|Configuration]]
 * [[Troubleshooting|Troubleshooting]]
-* [[Uninstalling|Uninstalling]]
 
 ✨ Features ([[view all|Features]])
 * [[Light Groups|Light-Groups]]
