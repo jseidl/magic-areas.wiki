@@ -20,6 +20,8 @@
 * [[Health Sensors|Health-Sensors]]
 * [[Presence Hold|Presence-Hold]]
 * [[Area-Aware Media Player|Area-Aware-Media-Player]]
+* [[BLE Tracker Sensor|BLE-Tracker-Sensor]]
+* [[Wasp in a box|Wasp-in-a-box]]
 
 📒 Cookbooks
 * [[Magic Areas in every room|Magic-Areas-in-every-room]]
