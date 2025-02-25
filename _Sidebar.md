@@ -25,3 +25,4 @@
 
 📒 Cookbooks
 * [[Magic Areas in every room|Magic-Areas-in-every-room]]
+* [[Brightness control for lights|Brightness-control-for-lights]
