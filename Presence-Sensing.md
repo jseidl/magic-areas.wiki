@@ -3,7 +3,7 @@ Magic Areas works by triggering Events whenever it senses a change in the presen
 ## Supported presence sources
 
 Currently, Magic Areas supports the following Home Assistant platforms:
-* Media Player
+* Media Player (and Remotes)
 * Binary Sensor
 * Device Tracker
 
