@@ -74,7 +74,7 @@ Apart from the regular motion / mmWave sensors, kitchen can have a few more sour
 * Use vibration sensors under your countertop as presence sources to catch when you're cutting stuff or placing dishes / glasses down.
 * Use power-metering smart outlets with Threshold sensor to trigger presence when using appliances such as toaster, kettle etc.
 
-### Pantry & Closets (and maybe Attics)
+### Pantry & Closets (and maybe Attics & small sheds)
 
 These are areas where you don't usually close the door behind you, they have their doors closed when not in use and open while in use. A single door (contact) sensor should be enough to keep the area occupied while the door is open and clear when closed. 
 
@@ -102,6 +102,8 @@ Wasp-in-a-box works well for bedrooms but only for bedtime when doors are actual
 
 > If you have a suite bedroom, make sure to use the attached bathroom's area state tracker sensor as a presence sensor on the bedroom. 
 
+> If you have a TV on your bedroom, you can add it as a presence source the same way as in the Family Room.
+
 ### (Home) Offices
 
 Areas that have computers on while in use can use this information for presence tracking. It's recommended that your computer is configure to auto-sleep after being idle for a while, in order to release presence. You can get this information from
@@ -113,10 +115,14 @@ If you mostly use this are for using the computer, that alone + PIR motion senso
 
 Using a vibration sensor on your chair can also work as source of presence, considering you have the habit of moving back and forth with the backrest or swinging your legs often.
 
-### Garage
+### Garage (and bigger sheds) 
 
 Garages are usually cluttered spaces which hinders the ability of motion sensors (PIR) of working at their best by having a lot of blind spots. This can be countered by adding more motion sensors but this will result in more batteries for you to change. My garage has 3 accesses, the main garage door, a side door to the outside and a door to the inside of the house. I have contact sensors on all of those accesses and I use the `door` sensors as presence sensing. I have a camera doing person detection via Frigate, a single motion sensor up in a corner opposite to the camera and the Wasp-in-a-box feature turned on.
 
 ### Basement
 
 Basements follow the same challenges as garages but it's not unusual to have the main access door open while you're down there so Wasp-in-a-box would not consistently help here. If you do usually close the door behind you (or it has auto-close), then Wasp-in-a-box will be useful. mmWave with a couple PIR motion sensors would be the best.
+
+### Gym
+
+If you use powered machines like treadmills, bikes, plug them into power-metering smart outlets and use a Threshold sensor to detect them being used. mmWave, Wasp-in-a-box and BLE trackers can also be used here. If you usually exercise with a smart speaker in the room, you can use this media player device as presence tracking as well.
