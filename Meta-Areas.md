@@ -1,10 +1,11 @@
 Meta-Areas are areas that are not explicitly defined in Home Assistant but are rather group of areas of a given [[type|Configuration#area-configuration-parameters]].
 
-Magic Area creates the following meta-areas:
+Magic Area allows you to create the following meta-areas:
 
 * Interior
 * Exterior
 * Global
+* Floors (a Floor Meta-Area for each floor you have configured in Home Assistant)
 
 The following features are compatible with meta-areas:
 
