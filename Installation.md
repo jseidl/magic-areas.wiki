@@ -4,7 +4,7 @@ Magic Areas can be installed manually or through HACS.
 
 ### HACS
 
-Go to HACS > Integrations > Click the `+` button > Search `magic areas` > Click on it > Click `Add Repository`.
+Magic Areas is on HACS default. Just search for the name and install it.
 
 ### Manual mode
 
