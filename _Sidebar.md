@@ -14,7 +14,7 @@
 ✨ Features ([[view all|Features]])
 * [[Light Groups|Light-Groups]]
 * [[Cover Groups|Cover-Groups]]
-* [[Climate Groups|Climate-Groups]]
+* [[Climate Control|Climate-Control]]
 * [[Media Player Groups|Media-Player-Groups]]
 * [[Aggregation|Aggregation]]
 * [[Health Sensors|Health-Sensors]]
