@@ -186,3 +186,22 @@ Basements follow the same challenges as garages but it's not unusual to have the
 ### Gym
 
 If you use powered machines like treadmills, bikes, plug them into power-metering smart outlets and use a Threshold sensor to detect them being used. mmWave, Wasp-in-a-box and BLE trackers can also be used here. If you usually exercise with a smart speaker in the room, you can use this media player device as presence tracking as well.
+
+## Meta-Areas
+
+Meta-Areas are areas that are not Home Assistant areas but rather represent logical groups of areas. In Magic Areas, you can specify whether the area is an interior or exterior area. This allows 3 meta-areas to be created: One for all interior areas, one for all exterior areas and a "Global" meta-area for all areas.
+
+This allows you to have things like:
+* Average temperature of your home's interior. (and all other aggregates)
+* Average illuminance of the exterior (to use as an "Area light sensor").
+* Control all lights in a floor at the same time.
+
+There are additional features that are exclusive to meta-areas such as the [[Area-aware media player|Area-aware-media-player]] and features that are not exclusive to meta-areas but makes more sense in meta-areas such as [[Climate control|Climate-control]].
+
+### Exterior meta-area
+
+I do recommend having illuminance sensors across your exterior areas for more accurate exterior luminance aggregation on the exterior meta-area.
+
+### Floor meta-areas
+
+I love those areas to tie my thermostat to the aggregate state of floors. Since I have a dual zone HVAC that exposes two climate entities to home assistant, I add [[Climate control|Climate-control]] to each floor pointing to each climate device. If you have a single zone HVAC in a two story house, you can use the Interior meta-area instead.
