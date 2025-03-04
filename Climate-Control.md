@@ -8,6 +8,6 @@ When configuring Climate Control, you will first be asked to select a climate de
 
 # How it works
 
-Pretty simple, the state changes (either primary [occupied/clear] or secondary [sleep/dark/extended], the configured climate will be set to the configured preset. 
+Pretty simple, the state changes (either primary [occupied/clear] or secondary [sleep/dark/extended]), the configured climate will be set to the configured preset. 
 
 > If you leave a preset mapping blank, climate control will not change any presets. This is useful if you don't want climate preset to change right away but only after being occupied for an `extended` time.
