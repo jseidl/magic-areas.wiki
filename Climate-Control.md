@@ -1,5 +1,3 @@
-# Climate control
-
 Climate control allows you to map area states to climate device presets. 
 
 When configuring Climate Control, you will first be asked to select a climate device which Magic Areas will then pull the available presets for mapping in the next screen.
