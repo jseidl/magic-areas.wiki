@@ -1,5 +1,3 @@
-# Wasp in a box
-
 ## How it works
 * If we see a wasp, then there is a wasp in the box.
 * If we close the box while there is a wasp in the box, then the wasp remains in the box.
