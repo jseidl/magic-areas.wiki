@@ -154,6 +154,8 @@ Wasp in a box are very good at this, have a contact sensor at the door, a batter
 
 "Clear timeout" setting for bathrooms is an artform and you will have to fiddle with it a bit as it will depend on your presence sources and how well they work. If wasp in a box is working reliable for you, you may be able to set a low "clear timeout".
 
+If you have an exhaust fan in your bathroom, you may want to use a humidity sensor paired with the [[Fan Groups|Fan-Groups]] feature tracking `humidity` of the area. This will automatically control your bathroom exhaust as needed.
+
 ### Bedrooms
 
 Bedrooms also should have at least a PIR motion sensor and a mmWave sensor. BLE trackers are particularly useful here as well. You can get fancy and use "bed sensors", either off-the-shelf or DIY using load-cells/bathroom scales (just google it).
@@ -163,6 +165,8 @@ Wasp-in-a-box works well for bedrooms but only for bedtime when doors are actual
 > If you have a suite bedroom, make sure to use the attached bathroom's area state tracker sensor as a presence sensor on the bedroom. This will help keep the bedroom occupied while you go to the bedroom in the middle of the night, otherwise your bedroom could go "clear" and when you walk back, the lights would turn on on you.
 
 > If you have a TV on your bedroom, you can add it as a presence source the same way as in the Family Room.
+
+If you have fans in your bedroom, you can use [[Fan Groups|Fan-Groups]] to control them based off the area's temperature (you will need a temperature sensor in the area, evidently).
 
 ### (Home) Offices
 
