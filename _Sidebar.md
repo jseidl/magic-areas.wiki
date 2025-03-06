@@ -14,6 +14,7 @@
 ✨ Features ([[view all|Features]])
 * [[Light Groups|Light-Groups]]
 * [[Cover Groups|Cover-Groups]]
+* [[Fan Groups|Fan-Groups]]
 * [[Climate Control|Climate-Control]]
 * [[Media Player Groups|Media-Player-Groups]]
 * [[Aggregation|Aggregation]]
