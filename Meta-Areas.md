@@ -2,8 +2,6 @@
 
 They are perfect for creating higher-level automations that span entire sections of your home — like controlling all lights on a floor, or monitoring the overall air quality inside your house.
 
----
-
 ## 🏗️ Types of Meta-Areas
 
 Magic Areas supports the following types of meta-areas:
@@ -16,8 +14,6 @@ Magic Areas supports the following types of meta-areas:
 | `Floors`        | Automatically creates one meta-area per floor based on your Home Assistant configuration |
 
 These meta-areas are automatically generated based on how your individual areas are configured.
-
----
 
 ## ⚙️ Features Compatible with Meta-Areas
 
