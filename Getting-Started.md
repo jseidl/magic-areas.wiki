@@ -1,8 +1,6 @@
 You’ve already [[installed|Installation]] Magic Areas—awesome! 🎉  
 Now let’s walk through how to set up your home with Magic Areas to make every room *magical*.
 
----
-
 ## 🏠 Step 1: Define Your Areas
 
 If you haven’t paid much attention to Home Assistant’s **Area Registry** before, now is the time!
@@ -11,8 +9,6 @@ Go to **Settings > Areas** and make sure every room or zone in your home is repr
 
 Once you’ve created your areas, go to **Settings > Devices & Services > Integrations**, click **+ Add Integration**, search for **Magic Areas**, and create a Magic Area for each of your defined areas.
 
----
-
 ## ⚙️ Step 2: Configure Each Magic Area
 
 After creating a Magic Area, go back to the **Integrations** page, find the Magic Areas entry for that area, and click **Configure**.
@@ -20,8 +16,6 @@ After creating a Magic Area, go back to the **Integrations** page, find the Magi
 All options are available in the UI, and every setting includes a helpful description.
 
 > 💬 Not sure what a setting means? Join us on [Discord](https://discord.gg/tvaS4BG5)—we’d love to help!
-
----
 
 ## 📥 Step 3: Include or Exclude Entities
 
@@ -34,15 +28,11 @@ However, not all entities can be assigned to areas (e.g., those without a `uniqu
 
 > ℹ️ Note: Includes/excludes apply globally across all features. Feature-specific exclusions are not currently supported.
 
----
-
 ## ✨ Step 4: Enable Features
 
 Magic Areas includes many powerful [[features|Features]]—from presence-based lighting to climate control and media routing.
 
 After the basic configuration, you’ll be prompted to select which features you want to enable for the area. The next screens will let you customize them in detail. Each setting includes descriptions to help you choose what fits best.
-
----
 
 ## 🛠️ Something’s Not Right?
 
