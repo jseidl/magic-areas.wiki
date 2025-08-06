@@ -1,24 +1,51 @@
-Magic Area's main goal is detecting an Area's _current presence state_. This is achieved by the means described on [[presence sensing|Presence-Sensing]], but we also track other secondary states to help out our features.
+Magic Areas’ primary goal is to understand and track an **area’s presence state** — that is, whether someone is currently there. But it doesn’t stop there: Magic Areas also monitors a set of **secondary states** that enrich how automations behave in each area.
 
-## Presence state
+## 🟢 Presence State
 
-For each area, Magic Areas will scan the [Area Registry](https://www.home-assistant.io/integrations/config/#areas) and pull all the entities assigned to that area*. It will then create an `binary_sensor.area_{area_name}` entity that will track the [[supported entities for presence sensing|Presence-Sensing#supported-presence-sources]]. Whenever one of those entities enter on of the [[supported states|Presence-Sensing#default-presence-states]], the area is considered `occupied` and this entity will have its state flipped to `on`.
+For each area defined in Home Assistant's [Area Registry](https://www.home-assistant.io/integrations/config/#areas), Magic Areas does the following:
 
-After all presence entities change to a non-presence state (e.g. `off`), the Area will wait for a given time (configurable under `Clear Timeout`) before flipping its state to `off` (`clear`).
+1. Scans the area for all associated entities.
+2. Identifies which entities are valid **presence sensors** (see: [Presence Sensing](Presence-Sensing)).
+3. Automatically creates a binary sensor entity:  
+   `binary_sensor.area_{area_id}`
 
-_(*) Note: MagicAreas only scans the area registry during load. If you make changes to the area registry (e.g. add a new entity to an area), you'll have to either change the area's configuration on the UI to force a reload or restart Home Assistant._
+This sensor reflects the **presence state** of the area:
 
-## Secondary states
+- When any presence entity enters a **presence state** (`on`, `home`, `playing`), the area is considered **occupied** (`on`).
+- Once all presence entities leave those states, Magic Areas waits for a short delay (configured via `Clear Timeout`) before marking the area as **clear** (`off`).
 
-Magic Areas track other states related to the area apart of the main _presence_ state. Those states are tracked by tracking specific entities (configurable) and our different [[features|Features]] listen to those states.
+> 🛠️ **Note:** Magic Areas only scans the Area Registry on startup or when the area is reloaded. If you add entities to an area after that, you’ll need to either restart Home Assistant or re-save the area’s config from the UI to refresh the scan.
 
-The secondary states are:
-* `dark`: Tracked by `Area Light Sensor`
-* `sleep`: Tracked by `Sleep Entity`
-* `accented`: Tracked by `Accent Entity`
-* `extended`: When occupied for more than `Extended Time` seconds
+---
 
-### Secondary state usage on features
-* [[Light Groups|Light-Groups]] currently considers all secondary states to decide whether to turn lights on and which lights to turn on.
-* [[Climate Groups|Climate-Groups]] supports turning climate devices `on` when area is occupied or only when it enters the `extended` state (default)
-* [[Area-Aware Media Player|Area-Aware-Media-Player]] will only play media on areas which are on the selected secondary states.
+## 🌙 Secondary States
+
+In addition to presence, Magic Areas tracks a set of **secondary states** that provide context about the area. These are based on specific configurable entities:
+
+| Secondary State | Triggered by...             |
+|-----------------|-----------------------------|
+| `dark`          | Area Light Sensor           |
+| `sleep`         | Sleep Entity                |
+| `accented`      | Accent Entity               |
+| `extended`      | Automatically, after area stays occupied for longer than `Extended Time` seconds |
+
+Secondary states are optional but very useful — especially when layering automations or refining behavior per room.
+
+---
+
+## 💡 How Secondary States Are Used
+
+Several Magic Areas features take advantage of these secondary states to fine-tune their behavior:
+
+- **[Light Groups](Light-Groups)**  
+  Use both presence and secondary states to determine which lights to turn on (e.g. only accent lighting when sleeping or dark).
+
+- **[Climate Control](Climate-Groups)**  
+  Can trigger presets based on state (e.g. only change temperature after an area has been `occupied` for a while → `extended`).
+
+- **[Area-Aware Media Player](Area-Aware-Media-Player)**  
+  Filters notification playback based on secondary states, such as avoiding alerts in sleeping areas or playing TTS messages only when someone has been around for a while.
+
+---
+
+By layering **presence** with **secondary states**, Magic Areas gives you fine-grained, context-aware control over your automations — making each room react more intelligently to how it's being used.
