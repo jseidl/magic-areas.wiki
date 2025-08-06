@@ -1,7 +1,5 @@
 Magic Areas can be installed in two ways: through [HACS](https://hacs.xyz) (recommended), or manually.
 
----
-
 ## 🚀 Installing via HACS (Recommended)
 
 Magic Areas is available in the [HACS default repository](https://hacs.xyz/). Just follow these steps:
@@ -13,8 +11,6 @@ Magic Areas is available in the [HACS default repository](https://hacs.xyz/). Ju
 5. Click **Download** to install.
 
 Once downloaded, restart Home Assistant.
-
----
 
 ## 🛠️ Manual Installation
 
@@ -29,8 +25,6 @@ Prefer to install manually? Here's how:
 
 3. Restart Home Assistant.
 
----
-
 ## ⚙️ Setting Up Magic Areas
 
 Once installed, setup is done entirely through the **Integrations UI**:
@@ -41,8 +35,6 @@ Once installed, setup is done entirely through the **Integrations UI**:
 4. Select the integration, choose an area to configure, and submit
 
 Magic Areas will now appear on your **Integrations** page. You can click **Configure** at any time to adjust its options. See the full [[Configuration]] guide for more.
-
----
 
 ## 🐛 Enabling Debug Logs (Optional)
 
