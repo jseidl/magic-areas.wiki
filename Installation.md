@@ -1,36 +1,61 @@
-> This wiki is for version `>=3.1.0`. For previous versions please check [here](https://github.com/jseidl/hass-magic_areas/wiki/Installation/625d2876a814a16f6b63a444d9b2b61819c1255e).
+Magic Areas can be installed in two ways: through [HACS](https://hacs.xyz) (recommended), or manually.
 
-Magic Areas can be installed manually or through HACS.
+---
 
-### HACS
+## 🚀 Installing via HACS (Recommended)
 
-Magic Areas is on HACS default. Just search for the name and install it.
+Magic Areas is available in the [HACS default repository](https://hacs.xyz/). Just follow these steps:
 
-### Manual mode
+1. Open HACS in your Home Assistant interface.
+2. Go to **Integrations**.
+3. Click the **+ Explore & Download Repositories** button.
+4. Search for `Magic Areas`.
+5. Click **Download** to install.
 
-Copy `custom_components/magic_areas` folder into your Home Assistant's `custom_component` folder.
+Once downloaded, restart Home Assistant.
 
-## Setting it Up
+---
 
-Everything will be configured using the `Integrations` UI on Home Assistant. 
+## 🛠️ Manual Installation
 
-* Go to `Integrations`
-* Click the `Add` button
-* Search for `Magic Areas`
-* Select your desired area and submit. 
+Prefer to install manually? Here's how:
 
-The entry will be created on your `Integrations` page where you can proceed to [[configure it|Configuration]] by clicking the `Configure` button next to the entry.
+1. Download the `magic_areas` integration folder from the [GitHub repository](https://github.com/jseidl/hass-magic_areas).
+2. Copy the entire `magic_areas` folder into your Home Assistant's `custom_components/` directory:
 
-## Debugging your installation
-
-Please enable debug logging by putting this in `configuration.yaml`:
-
-```yaml
-logger:
-    default: warning
-    logs:
-        custom_components.magic_areas: debug
+```
+<config>/custom_components/magic_areas
 ```
 
-## What's next?
-After you verified that your installation works, proceed to our [[Getting Started|Getting-Started]] doc!
+3. Restart Home Assistant.
+
+---
+
+## ⚙️ Setting Up Magic Areas
+
+Once installed, setup is done entirely through the **Integrations UI**:
+
+1. Go to **Settings > Devices & Services > Integrations**
+2. Click **+ Add Integration**
+3. Search for `Magic Areas`
+4. Select the integration, choose an area to configure, and submit
+
+Magic Areas will now appear on your **Integrations** page. You can click **Configure** at any time to adjust its options. See the full [[Configuration]] guide for more.
+
+---
+
+## 🐛 Enabling Debug Logs (Optional)
+
+Having trouble or want to dive deeper? You can enable debug logs by adding the following to your `configuration.yaml`:
+```yaml
+logger:
+  default: warning
+  logs:
+    custom_components.magic_areas: debug
+```
+
+Then restart Home Assistant. Debug messages will now appear in your logs.
+
+## ✅ What’s Next?
+Once Magic Areas is installed and running, check out the [[Getting Started]] guide to learn how to make your first area magical!
+
