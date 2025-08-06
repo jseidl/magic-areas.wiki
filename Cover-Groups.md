@@ -1,3 +1,8 @@
-This feature automatically creates [cover groups](https://www.home-assistant.io/integrations/cover.group/) for an area with all the `cover` entities for that area.
+# 🪟 Cover Groups
 
-This feature will not create a group if there are no `cover` entities in the area.
+The **Cover Groups** feature automatically creates a [cover group](https://www.home-assistant.io/integrations/cover.group/) in Home Assistant for each area, grouping all the `cover` entities assigned to that area.
+
+> ⚠️ If an area has no `cover` entities, no group will be created.
+
+This allows for easier control of multiple covers (like blinds, shutters, garage doors) in a single area with one entity.
+
