@@ -16,8 +16,6 @@ This sensor reflects the **presence state** of the area:
 
 > 🛠️ **Note:** Magic Areas only scans the Area Registry on startup or when the area is reloaded. If you add entities to an area after that, you’ll need to either restart Home Assistant or re-save the area’s config from the UI to refresh the scan.
 
----
-
 ## 🌙 Secondary States
 
 In addition to presence, Magic Areas tracks a set of **secondary states** that provide context about the area. These are based on specific configurable entities:
@@ -30,8 +28,6 @@ In addition to presence, Magic Areas tracks a set of **secondary states** that p
 | `extended`      | Automatically, after area stays occupied for longer than `Extended Time` seconds |
 
 Secondary states are optional but very useful — especially when layering automations or refining behavior per room.
-
----
 
 ## 💡 How Secondary States Are Used
 
