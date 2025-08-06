@@ -1,78 +1,93 @@
-# General
+# 💡 Light Groups
 
-This feature on the bare minimum automatically creates [light groups](https://www.home-assistant.io/integrations/light.group/) for an area with all the `light` entities for that area.
+The **Light Groups** feature in Magic Areas helps you organize and automate your lights more intelligently and contextually—starting with automatic [light group](https://www.home-assistant.io/integrations/light.group/) creation and adding rich, state-aware behavior for smarter automation.
 
-> This feature will not create a group if there are no `light` entities in the area.
+## ✅ Basic Functionality
 
-# Secondary Light Groups
+At its simplest, this feature automatically creates a Home Assistant light group for each area using all `light` entities assigned to it.
 
-Light Groups allows you to classify your lights into different predefined groups:
-* Overhead Lights
-* Accent Lights
-* Task Lights
-* Sleep Lights (a.k.a. Night Lights)
+> ⚠️ No group will be created if there are no `light` entities in the area.
 
-## Overhead lights
+## 🌈 Secondary Light Groups
 
-Overhead lights usually are the main lights for a room.
+You can further classify your lights into **secondary groups** with specific purposes:
 
-## Accent Lights
+- **Overhead Lights** – Main ceiling lights for general illumination.
+- **Accent Lights** – Decorative or highlight lighting (e.g., under cabinets, wall sconces).
+- **Task Lights** – Focused lights for workspaces, desks, or reading.
+- **Sleep Lights** – Dim lighting suitable for nighttime or bedtime use.
 
-[Accent lights](https://en.wikipedia.org/wiki/Accent_lighting) are lights for focusing on walls, particular objects and so on.
+Each of these groups—when populated—will automatically have their own dedicated `light.group` created in Home Assistant.
 
-## Task Lights
+These groups can also be linked to an area's **secondary states** (e.g., `sleep`, `accented`, `extended`) for smarter automation based on context.
 
-[Task lights](https://en.wikipedia.org/wiki/Task_lighting) are lights often used to increase illuminance while performing some task, like a desk light or a floor lamp.
+> 🧠 To enable automation, turn on the `Light Control ($Area)` switch entity that Magic Areas creates for each area.
 
-## Secondary light groups
+## 🔁 Automatic Control
 
-The groups above that have lights defined will also have [light groups](https://www.home-assistant.io/integrations/light.group/) created for those in Home Assistant. These groups can be tied to an Areas' [[secondary states|Area-State#secondary-states]] so they turn on and off according to those states.
+Magic Areas can **automatically turn lights on or off** based on:
 
-> Automatic turning on and off of lights require that you turn on the switch entity named `Light Control ($Area)` for the respective area (created by the integration).
+- The area's **primary presence state**: `occupied` or `clear`
+- The area's **secondary states**: `dark`, `extended`, `sleep`, etc.
 
-# Automatic Control
+### 🌒 The `dark` State
 
-Automatic Control will automatically turn lights on or off depending on the areas' `state` (`occupied`/`clear`) or `secondary_state` (`extended`,`accented` etc). 
+If you've configured a `dark` sensor for the area, lights will only turn on **when the area is both occupied _and_ dark**. Otherwise, lights will turn on anytime the area becomes occupied.
 
-## `Dark` state
+> ✅ If the area becomes dark **while already occupied**, lights will turn on immediately.
 
-If you have a `dark` secondary state configured, lights will only be turned on when dark. If you don't, lights will turn on all the time the area is `occupied`.
+#### Dark State Behavior Matrix
 
-> If an area enters the `dark` secondary state while it's occupied, lights will turn on.
+| Area State | Is `dark` configured? | Dark State | Lights will...   |
+|------------|-----------------------|------------|------------------|
+| `occupied` | ❌ No                 | N/A        | Turn on          |
+| `occupied` | ✅ Yes               | `off`      | Do nothing       |
+| `occupied` | ✅ Yes               | `on`       | Turn on          |
+| `clear`    | ❌ No                 | N/A        | Turn off         |
+| `clear`    | ✅ Yes               | `off`      | Turn off         |
+| `clear`    | ✅ Yes               | `on`       | Turn off         |
 
-### Dark state behavior matrix
+### 💡 Automatically Turning Off Lights
 
-| Area State | Are dark entity and state configured? | Dark entity state | Lights should... |
-| ------------- | ------------- | ------------- | ------------- |
-| occupied | no | n/a | turn on |
-| occupied | yes | off | no-op |
-| occupied | yes | on | turn on |
-| clear | no | n/a | turn off |
-| clear | yes | off | turn off |
-| clear | yes | on | turn off |
+When an area becomes `clear`, **all lights are turned off**, regardless of secondary state.  
+If you want to prevent this, you can disable **Automatic Control** for the area.
 
-## Automatically turning off the lights
+## 🧩 Advanced: Secondary Light Group Control
 
-As you can see on the table above, area going `clear` will turn off **ALL** lights independently of secondary state. If you do not want lights to be turned `off`, disable _Automatic Control_.
+Secondary light groups can be tied to specific **area states** (primary or secondary). A group will only turn on if the area is currently in one of the selected states.
 
-## Secondary Light Group control
+### 🔘 Define Triggering States for Each Group
 
-_Secondary Light Groups_ can be tied to specific `secondary states`. Lights will only be turned on if the area has that configured secondary state. If the area loses the secondary state, the light group will turn off.
+Each light group can be associated with one or more states that should trigger it. These may include:
 
-### States which `$light_group` should turn on
+- `occupied` (default)
+- `sleep`
+- `extended`
+- `accented`
+- Or any other defined secondary state
 
-Here you can select which area states (either the primary `occupied` or any of the secondary ones) which this light will be tied to.
+> ❗Light group categories (Overhead, Accent, Task, Sleep) are **not automatically mapped** to states. For example, a "Sleep Light" does **not** turn on automatically during the `sleep` state unless you explicitly configure it to do so.
 
-Light group categories (Overhead, Task, Sleep, Accent) are **NOT** tied to any area state. "Sleep Lights" are not tied to the "sleep" state despite the name. You can tie any category to any state. In order to have any category to be your sleep lights, for example, you have to select the "sleep" state on the this configuration parameter.
+💡 *If you want a light group to remain active across multiple states (e.g., `occupied` and `extended`), make sure to select all relevant states.*
 
-> If you don't want your light groups tied to `occupied` state to turn off when the area goes into `extended` state, you have it to define both states for that group.
+### 🔄 When Should the Light Group React?
 
-### When `$light_group` should be controlled
+You can specify **when** a light group should respond to area state changes:
 
-You may either want the _Secondary Light Group_ to be controlled only when an area changes from `clear` to `occupied` (`occupancy`) or whenever that secondary state changes (`state`). 
+- `occupancy` – The group only activates when the area transitions from `clear` to `occupied`.
+- `state` – The group reacts to changes in the **specific secondary state** (e.g., whenever the `sleep` state is entered or exited).
 
-For example, you may want that your `extended` lights change whenever that state changes but you also may want your `sleep` lights to only change when you first enter the room, not when the state changes.
+For example:
+- You might want `sleep` lights to turn on **only** when first entering the room (`occupancy`).
+- You might want `accent` lights to respond **whenever** the state changes (`state`).
 
-## Brightness/Color temperature control
+## 🎚️ Brightness and Color Temperature
 
-_Automatic Control_ **does NOT control** anything other than turning on or off the lights. There are integrations that does this job very well such as [[Adaptive Lighting|https://github.com/basnijholt/adaptive-lighting/]] or [[Circadian Lighting|https://github.com/claytonjn/hass-circadian_lighting]], so that's left out intentionally by design.
+Magic Areas **does not control brightness or color temperature** of lights.
+
+This is by design, and you are encouraged to use existing integrations like:
+
+- [Adaptive Lighting](https://github.com/basnijholt/adaptive-lighting/)
+- [Circadian Lighting](https://github.com/claytonjn/hass-circadian_lighting)
+
+These handle brightness and temperature more effectively and are fully compatible with Magic Areas.
