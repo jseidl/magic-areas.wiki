@@ -1,27 +1,37 @@
-If you've followed our [[installation instructions|Installation]] and our [[getting started guide|Getting-Started]], you shouldn't have any issues but I understand sometimes things can go sideways.
+If you’ve followed our [[Installation]] and [[Getting Started|Getting-Started]] guides, things should be smooth sailing 🛶—but if something’s acting weird, this page will help you debug it.
 
-## Enabling logging
+## 🧪 Step 1: Enable Logging
 
-First of all, make sure to enable at least `info` level (`debug` can be very noisy, only enable as a last-resort) logging by adding the following to your `configuration.yaml`. 
+The first step to troubleshooting is **turning on logging** so you can see what’s going on behind the scenes.
 
+> 🟡 Tip: Use `info` level for general debugging. Use `debug` only as a last resort—it’s very verbose.
 
-```yaml
-logger:
-    default: warning
-    logs:
-        custom_components.magic_areas: debug
-```
+### 🔍 Basic Logging Setup
 
-If you know which feature you're debugging, you can specify which platform you want to log (e.g. `media_player` for [[Media Player Groups|Media-Player-Groups]] / [[Area-Aware Media Player|Area-Aware-Media-Player]]):
+Add this to your `configuration.yaml`:
 
 ```yaml
 logger:
-    default: warning
-    logs:
-        custom_components.magic_areas.media_player: debug
+  default: warning
+  logs:
+    custom_components.magic_areas: info
 ```
 
-If you're trying to debug loading issues, then it's better to enable debug globally then disable on all components
+### 🎯 Debug a Specific Feature
+
+If you’re debugging a specific platform (like `media_player` for [[Media Player Groups|Media-Player-Groups]] or [[Area-Aware Media Player|Area-Aware-Media-Player]]), you can target that platform directly:
+
+```yaml
+logger:
+  default: warning
+  logs:
+    custom_components.magic_areas.media_player: debug
+```
+
+### 🧱 Debug Area Initialization / Load Issues
+
+To debug area loading and avoid noisy output from other features, you can enable debug globally for `magic_areas` while silencing the individual platforms:
+
 ```yaml
 logger:
   default: warn
@@ -37,20 +47,30 @@ logger:
     custom_components.magic_areas.cover: warn
     custom_components.magic_areas.config_flow: warn
 ```
-Usually the log messages are pretty forward towards what your issue is.
 
-## Common issues
+Once enabled, restart Home Assistant and check the **Logs** section under **Developer Tools**. Most errors are self-explanatory.
 
-### Entity not being added to the area
+## ❗ Common Issues
 
-If an entity fails to be added to an area, view the entity on `Developer Tools` or via the `Entity filter` menu.
+### 🚫 Entity Not Being Added to an Area
 
-Make sure the entity:
-* Is one of the [[supported platforms|Presence-Sensing#supported-presence-sources]]
-* (If `binary_sensor`) Has a `device_class` within the [[presence sensor device classes|Configuration#area-configuration-parameters]]
-* Entity is added to the given area on Home Assistant
+If an entity doesn’t seem to be included in a Magic Area:
 
+1. Go to **Developer Tools > States** or use the **Entity Filter** menu.
+2. Check that the entity:
+   - ✅ Belongs to a [[supported platform|Presence-Sensing#supported-presence-sources]]
+   - ✅ (If it’s a `binary_sensor`) Has a `device_class` that is [[supported for presence sensing|Configuration#area-configuration-parameters]]
+   - ✅ Is actually assigned to an area in Home Assistant
 
+If any of the above isn’t true, the entity may not be recognized by Magic Areas. Use `Include Entities` in the configuration to override it if needed.
 
-## If everything else fails
-Go ahead and [open us a ticket](https://github.com/jseidl/hass-magic_areas/issues)! Make sure to include the relevant part of your logs and a full description of the situation.
+## 🆘 Still Stuck?
+
+No worries! You can:
+
+- Open a [GitHub issue](https://github.com/jseidl/hass-magic_areas/issues) with:
+  - A **clear description** of your setup and what’s going wrong
+  - A **log excerpt** showing the problem (please format it!)
+- Join our [Discord community](https://discord.gg/tvaS4BG5) for help from other Magic Area users
+
+We’re happy to help you get everything working! 💫
