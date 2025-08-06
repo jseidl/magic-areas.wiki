@@ -1,36 +1,63 @@
-Magic Areas works by triggering Events whenever it senses a change in the presence withing a given area. Different platforms are used to sense presence (see below) in different ways but all boils down to the states given out by those platforms.
+Magic Areas works by detecting presence within an area and triggering state changes or automations accordingly. It does this by monitoring presence-related events from specific Home Assistant entity types and interpreting their states to determine whether an area is occupied or clear.
 
-## Supported presence sources
+## 🛰️ Supported Presence Sources
 
-Currently, Magic Areas supports the following Home Assistant platforms:
-* Media Player (and Remotes)
-* Binary Sensor
-* Device Tracker
+Magic Areas currently supports presence sensing from the following Home Assistant platforms:
 
-This might seem like a limited set but this is due Magic Areas relying on those platforms straightforward states and `device_class` in order to figure out automatically which entities can be used for presence sensing.
+- `media_player` (and `remote`)
+- `binary_sensor`
+- `device_tracker`
 
-For example, it assumes:
-* If a Media Player entity is playing in a given area, that this area must be occupied.
-* If a device tracked by a `device_tracker` (say, a desktop computer) is `home`, then that area must be occupied.
-* If some Binary Sensors (see below for the default and supported device classes) are on `on` state, then ... you catch the drift!
+This may seem like a limited list, but it's intentional. Magic Areas relies on clear and predictable `states` and `device_class` values to automatically detect which entities can be used for presence sensing — with no manual configuration required in most cases.
 
-## Default presence states
-* `on`
-* `home`
-* `playing`
+### Presence logic examples:
 
-## Default Binary Sensor device classes
-* `presence`
-* `motion`
-* `occupancy`
+- If a `media_player` is **playing** in an area → the area is considered **occupied**.
+- If a `device_tracker` entity (e.g., your laptop) is **home** → the area is **occupied**.
+- If a `binary_sensor` for motion or presence is **on** → the area is **occupied**.
 
-Those device classes can be configured on the UI to support additional ones to fit your need. For example you might want to have `door` device class to indicate presence, as I do for my kitchen-to-garage door.
+## 🧠 Default Presence States
 
-# Known limitations
+The following entity states are used by default to infer presence:
 
-We cannot reliably decide if a `switch` entity or other sensors can be used for presence sensing but nothing stops you from using [Template Binary Sensors](https://www.home-assistant.io/integrations/template) or [Switch as X](https://www.home-assistant.io/integrations/switch_as_x/). 
+- `on`
+- `home`
+- `playing`
 
-Here's a few ideas:
-* Using power consumption of a `power` sensor within a threshold (I use this for TV, workstation monitors, treadmill and others) with a Template Binary Sensor
-* Using the state of a `switch`
-* Pairing with [Room Assistant](https://www.room-assistant.io/) sensor depending on which room it has on its state
+## 📡 Default `binary_sensor` Device Classes
+
+Magic Areas automatically uses the following `device_class` values for `binary_sensor` entities:
+
+- `motion`
+- `occupancy`
+- `presence`
+
+These cover most sensors used for room occupancy detection.
+
+You can also **extend this list** in the UI if you use other sensors that make sense for your setup — for example, using a `door` sensor on a frequently used door like your garage entry.
+
+---
+
+## ⚠️ Known Limitations
+
+Some Home Assistant entities — such as `switch` or general-purpose `sensor` — don’t reliably convey presence information by default. However, you can easily work around this using Home Assistant’s flexible templating tools.
+
+### 💡 Tips for Custom Presence Detection
+
+You can create custom presence logic using these tools:
+
+- **[Template Binary Sensors](https://www.home-assistant.io/integrations/template/)**  
+  Use them to turn power or status sensors into binary `on`/`off` presence indicators.
+
+- **[Switch as X](https://www.home-assistant.io/integrations/switch_as_x/)**  
+  Useful for converting smart plugs into presence sensors by modeling them as something else.
+
+### ✅ Example Use Cases:
+
+- Detect TV usage by monitoring power draw with a smart plug, then create a template binary sensor to represent presence.
+- Use a door contact sensor (`device_class: door`) to indicate occupancy when a specific door opens.
+- Combine with external solutions like [Bermuda](https://github.com/agittins/bermuda), [ESPresence](https://espresense.com/) and [Room Assistant](https://github.com/mKeRix/room-assistant) to use Bluetooth-based room tracking.
+
+---
+
+With the right combination of sensors and logic, Magic Areas can reliably detect presence in every corner of your home — even in edge cases!
