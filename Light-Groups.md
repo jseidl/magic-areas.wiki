@@ -79,6 +79,36 @@ For example:
 - You might want `sleep` lights to turn on **only** when first entering the room (`occupancy`).
 - You might want `accent` lights to respond **whenever** the state changes (`state`).
 
+## 🧠 Usage Examples
+
+### 🛋️ Evening ambiance with accent lights
+
+Configure your `Accent Lights` group to turn on during the `extended` state in the living room.
+
+- **Why**: You want soft lighting during movie nights or relaxing evenings.
+- **How**: Tie the `accent` group to the `extended` state using `state` trigger mode.
+
+### 💤 Nighttime routine in bedrooms
+
+Use `Sleep Lights` tied to the `sleep` state and set to activate only via `occupancy`.
+
+- **Why**: You want dim lights to turn on when someone enters a room at night.
+- **How**: Map `sleep` lights to the `sleep` state and trigger them only on `occupancy` so they don’t toggle unnecessarily.
+
+### 💼 Focus lighting for work areas
+
+Assign `Task Lights` in your home office to respond to the `occupied` state.
+
+- **Why**: When someone enters the office, the desk lamp should turn on automatically.
+- **How**: Link the `task` group to the `occupied` state using either `occupancy` or `state` depending on behavior preference.
+
+### 🧹 Cleaning mode lighting
+
+Tie all `Overhead Lights` in a floor meta-area to the `cleaning` state (if configured).
+
+- **Why**: Maximize brightness when cleaning is underway.
+- **How**: Map `overhead` lights to the `cleaning` state using `state` mode for immediate reaction.
+
 ## 🎚️ Brightness and Color Temperature
 
 Magic Areas **does not control brightness or color temperature** of lights.
