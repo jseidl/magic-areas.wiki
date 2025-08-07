@@ -1,5 +1,3 @@
-# 💡 Light Groups
-
 The **Light Groups** feature in Magic Areas helps you organize and automate your lights more intelligently and contextually—starting with automatic [light group](https://www.home-assistant.io/integrations/light.group/) creation and adding rich, state-aware behavior for smarter automation.
 
 ## ✅ Basic Functionality
