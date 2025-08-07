@@ -59,7 +59,7 @@ If an entity doesn’t seem to be included in a Magic Area:
 1. Go to **Developer Tools > States** or use the **Entity Filter** menu.
 2. Check that the entity:
    - ✅ Belongs to a [[supported platform|Presence-Sensing#supported-presence-sources]]
-   - ✅ (If it’s a `binary_sensor`) Has a `device_class` that is [[supported for presence sensing|Configuration#area-configuration-parameters]]
+   - ✅ (If it’s a `binary_sensor`) Has a `device_class` that is [[supported for presence sensing|Presence-Sensing]]
    - ✅ Is actually assigned to an area in Home Assistant
 
 If any of the above isn’t true, the entity may not be recognized by Magic Areas. Use `Include Entities` in the configuration to override it if needed.
@@ -71,6 +71,6 @@ No worries! You can:
 - Open a [GitHub issue](https://github.com/jseidl/hass-magic_areas/issues) with:
   - A **clear description** of your setup and what’s going wrong
   - A **log excerpt** showing the problem (please format it!)
-- Join our [Discord community](https://discord.gg/tvaS4BG5) for help from other Magic Area users
+- Join our [Discord community](https://discord.gg/3yu2F7bSaT) for help from other Magic Area users
 
 We’re happy to help you get everything working! 💫
