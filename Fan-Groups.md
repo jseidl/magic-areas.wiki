@@ -2,7 +2,7 @@ Fan Groups work similarly to a simpler version of the [Generic Thermostat](https
 
 The fans will automatically turn `on` 🔛 when the tracked sensor’s value rises above a configured `setpoint`, and turn `off` 🔘 when it falls below.
 
-## Use Cases 🛠️
+## 🛠️ Use Cases
 
 * Turning fans on when it’s too hot 🔥
 * Activating bathroom exhaust fans when humidity is too high 💦
