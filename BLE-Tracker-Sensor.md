@@ -1,8 +1,52 @@
-BLE trackers are awesome when you have them sprinkled all over your house. Since they're text-based sensors, you would usually need to make several (one for each area) [template binary sensors](https://www.home-assistant.io/integrations/template/) that are `on` when the value matches the area name and use these binary sensors as presence entities in Magic Areas. 
+The **BLE Tracker Monitor** feature streamlines presence detection using **text-based BLE sensors**, such as those from Bermuda, ESPresense, or Room Assistant.
 
-With this feature, you can reference those BLE Tracker text-based sensors directly and Magic Areas will create the binary sensor for you (with similar logic) and use it for presence sensing automatically. The logic checks if the tracked sensor's state (lowercased) matches the area name, the area ID or the area slug (all lowercased). Any sensor that can present either of those in their value can work with this feature.
+## 📍 Why use it?
+
+Normally, you’d need to manually create multiple [template binary sensors](https://www.home-assistant.io/integrations/template/)—one per area—to convert each tracker’s text state (e.g., `kitchen`, `bedroom`) into a usable `on`/`off` signal for presence detection.
+
+Magic Areas eliminates this hassle by doing it automatically.
+
+## ⚙️ How it works
+
+When you reference a BLE tracker sensor in the area config, Magic Areas will:
+
+- Automatically create a binary presence sensor.
+- Track its state by checking whether it matches:
+  - the **area name**
+  - the **area ID**
+  - the **area slug**  
+  (All compared in lowercase)
+
+If there's a match, the area will be considered `occupied`.
+
+This allows Magic Areas to **use the tracker directly for presence detection**, without needing custom templates.
+
+> ✅ Any text-based sensor that reports an area name, ID, or slug can be used with this feature—not just BLE trackers.
+
+## 🧠 Compatibility
+
+This feature is known to work with:
+
+- [Bermuda](https://github.com/agittins/bermuda) ✅
+- [ESPresence](https://espresense.com/) ⚠️ (dependent on consistent naming)
+- [Room Assistant](https://github.com/mKeRix/room-assistant) ⚠️
+
+> 💬 Have another system that reports presence as area names or IDs? It’ll likely work too.
+
+## ⚠️ Flappy Sensors? Read This
 
 > [!IMPORTANT]
-> These sensors can be flappy and it is recommended to add them to the "keep only sensors" list.
+> BLE trackers can be **flappy**—reporting incorrect or outdated values momentarily.  
+> To prevent incorrect `clear` states, it’s highly recommended to add them to the **"keep only sensors"** list in your area config.
 
-This feature is known to work with [Bermuda](https://github.com/agittins/bermuda) but other integrations like [ESPresence](https://espresense.com/) and [Room Assistant](https://github.com/mKeRix/room-assistant) should work as well.
+This ensures their presence signal is only _added_ to detection logic and not used as the sole decider.
+
+## 💡 Example Use Case
+
+Let’s say your Bermuda tracker reports `"living_room"` when it detects a person in the Living Room.
+
+Magic Areas will:
+
+- Detect that `living_room` matches the area's slug
+- Set the Living Room area to `occupied`
+- No template sensors needed!
