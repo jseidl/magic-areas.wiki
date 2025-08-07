@@ -1,17 +1,73 @@
-## How it works
-* If we see a wasp, then there is a wasp in the box.
-* If we close the box while there is a wasp in the box, then the wasp remains in the box.
-* If the box remains closed when there is a wasp in the box, and the wasp stops moving, we assume it's still in the box.
-* If the box is opened, and the wasp is not moving, we assume that the wasp has escaped (there is no wasp in the box).
+The **Wasp in a Box** 🐝📦 feature improves presence detection by adding **contextual logic** to motion-based sensors using an associated door or entry sensor.
 
-> Wasp in a box will force the sensor to be `off` when there's a "box event" (door open/close) and will check for wasps after `delay` seconds. This is useful because when you're leaving a room, your wasp sensor will still be `on` for a few seconds, so we need to wait for it to go `off` before we check for wasps and see none (as expected, as we just left the room). In the opposite case where we open the door, enter the room and close the door behind us, we need to make a movement at least once after the `delay` time to re-trigger the sensor and hold the wasp until the box is open again.
+It’s based on a simple concept:
 
-Magic Areas will create a "Wasp in a box" `binary_sensor` which automatically will be used for presence tracking in that area.
+## 🧠 How It Works
 
-> Wasp in a box uses your `aggregates` for wasp and box sensors.
+1. If we **see a wasp**, there is a wasp in the box.  
+2. If we **close the box** while the wasp is inside, the wasp stays inside.  
+3. If the box remains closed and the wasp **stops moving**, we **assume** it's still inside.  
+4. If the box is **opened again** and the wasp isn’t moving, we assume it’s **gone**.
 
+> 🧪 This helps avoid false clears due to motion sensors timing out after you’ve already left the room—preserving presence state more accurately.
 
+When enabled, Magic Areas will:
 
-## Available box and wasp sensor `device_classes`
-* Wasp sensors device classes (configurable): `occupancy`, `motion` (default) and `presence`
-* Box sensors device classes (not configurable - will determine existence on load): `door` and `garage_door`
+- Create a `binary_sensor` for each area using this logic.
+- Automatically use it for presence tracking (replacing or supplementing your regular motion sensors).
+- Use the area’s **aggregated wasp and box sensors** (see below).
+
+## ⏱️ Delay Behavior
+
+Wasp in a Box forces the sensor **off** during a "box event" (i.e., door/garage opens or closes), and only checks for wasps after a configurable `delay`.
+
+This ensures:
+
+- When leaving a room (motion still `on`, door opens), we **wait** before checking motion again.
+- When entering and closing the door, we must **trigger motion again after the delay** to confirm occupancy.
+
+> ✅ This avoids premature `clear` states and provides more reliable presence when entering or exiting enclosed rooms.
+
+## 📦 Sensor Types Used
+
+### Wasp Sensors 🐝 (Configurable)
+
+These indicate movement inside the area:
+
+- `motion` (default)
+- `occupancy`
+- `presence`
+
+You can configure which device classes to treat as wasps.
+
+### Box Sensors 📦 (Auto-detected)
+
+These indicate entry/exit points (the "box"):
+
+- `door`
+- `garage_door`
+
+These are automatically detected during setup—no configuration needed.
+
+## ✅ Presence Integration
+
+Once enabled, Magic Areas will:
+
+- Automatically create a `binary_sensor.magic_areas_wiab_$area`  
+- Use it for **presence tracking** in that area
+
+## 💡 Tip
+
+Use this feature for **enclosed spaces** like:
+
+- Bathrooms 🚻
+- Bedrooms 🚪
+- Offices with doors 🧑‍💻
+- Garages
+- Laundry rooms ...
+
+It’s especially helpful in areas where **door activity strongly implies entrance/exit**.
+
+---
+
+For even more precise presence, pair Wasp in a Box with [BLE Tracker Monitor](#ble-tracker-monitor) and other presence sources.
