@@ -34,7 +34,7 @@ Once installed, setup is done entirely through the **Integrations UI**:
 3. Search for `Magic Areas`
 4. Select the integration, choose an area to configure, and submit
 
-Magic Areas will now appear on your **Integrations** page. You can click **Configure** at any time to adjust its options. See the full [[Configuration]] guide for more.
+Magic Areas will now appear on your **Integrations** page. You can click **Configure** at any time to adjust its options. See each [[feature|Features]] for information on the configuration options for each.
 
 ## 🐛 Enabling Debug Logs (Optional)
 
