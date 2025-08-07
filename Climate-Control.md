@@ -4,7 +4,7 @@ When configuring Climate Control, you will first be asked to select a climate de
 
 > Climate control is best used in meta-areas such as Interior or Floor-meta areas. Meta-areas secondary states (such as sleep 🛌) are calculated from child areas. Secondary state calculation method for meta-areas is available in the UI.
 
-# ⚙️ How it works
+## ⚙️ How it works
 
 Pretty simple: when the state changes (either primary [occupied/clear] or secondary [sleep/dark/extended]), the configured climate device will be set to the mapped preset.
 
