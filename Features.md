@@ -27,7 +27,7 @@ Passive entity grouping for easier control.
 ## 📊 Sensor Features
 Sensor logic, tracking, and hazard detection.
 
-* 📍 [[BLE Tracker Sensors|BLE-Tracker-Sensors]]  
+* 📍 [[BLE Tracker Sensors|BLE-Tracker-Sensor]]  
   Adds support for BLE presence sensors (e.g., Bermuda, ESPresence, Room Assistant). Automatically maps tracked devices to areas.
 
 * 📊 [[Aggregation|Aggregation]]  
