@@ -71,6 +71,5 @@ This automation:
 - Get **real-time alerts** for important safety issues.
 - Avoid manually checking dozens of sensors—let Magic Areas watch them for you.
 - Build automations that respond to **area-level** issues, not just individual devices.
-- Combine with [[Notification Routing]] for contextual alerts (e.g., only notify if someone is home).
 
 > ✅ Tip: You can use individual area health sensors for room-level automations, or use meta-areas (like `Interior`) for whole-home monitoring.
