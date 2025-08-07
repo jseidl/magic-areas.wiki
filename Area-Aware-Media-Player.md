@@ -10,8 +10,6 @@ Instead of broadcasting audio throughout your home, this feature ensures message
 
 > ✅ Works great with [Home Assistant Alerts](https://www.home-assistant.io/integrations/alert/) and other notification automations.
 
----
-
 ## 🎛️ Configuration Options
 
 > ⚠️ This feature must be **enabled per area**. If an area has it disabled, it will not participate in media routing—even if it's occupied.
@@ -38,8 +36,6 @@ Define which area states allow notifications to be played in that area.
 
 💡 *Use `occupied` for immediate feedback, or restrict to `extended` for less frequent areas like bedrooms.*
 
----
-
 ## 🚀 How It Works
 
 When you send a `play_media` command to `media_player.magic_areas_area_aware_media_player_global`, Magic Areas will:
@@ -52,8 +48,6 @@ When you send a `play_media` command to `media_player.magic_areas_area_aware_med
 - Only **occupied areas** matching the configured states will receive audio
 - Media is **duplicated** across multiple areas if more than one qualifies
 - **No playback** occurs in sleeping, empty, or excluded areas
-
----
 
 ## 📣 Example: TTS Notification
 
@@ -68,7 +62,6 @@ data:
 
 This will play the message **only in occupied areas** using configured media players.
 
----
 
 ## 🗣️ Example: Notify TTS Integration
 
@@ -92,7 +85,6 @@ data:
 
 This will speak the message **only where people are present**.
 
----
 
 ## 🔗 Related
 
