@@ -15,11 +15,11 @@ You can further classify your lights into **secondary groups** with specific pur
 - **Task Lights** – Focused lights for workspaces, desks, or reading.
 - **Sleep Lights** – Dim lighting suitable for nighttime or bedtime use.
 
-Each of these groups—when populated—will automatically have their own dedicated `light.group` created in Home Assistant.
+Each of these groups—when populated—will automatically have their own dedicated `light` group created in Home Assistant.
 
 These groups can also be linked to an area's **secondary states** (e.g., `sleep`, `accented`, `extended`) for smarter automation based on context.
 
-> 🧠 To enable automation, turn on the `Light Control ($Area)` switch entity that Magic Areas creates for each area.
+> 🧠 To enable automation, turn on the `Light Control ($Area)` switch entity that Magic Areas creates for each instance.
 
 ## 🔁 Automatic Control
 
