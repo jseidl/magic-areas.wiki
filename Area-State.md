@@ -2,7 +2,7 @@ Magic Areas’ primary goal is to understand and track an **area’s presence st
 
 ## 🟢 Presence State
 
-For each area defined in Home Assistant's [Area Registry](https://www.home-assistant.io/integrations/config/#areas), Magic Areas does the following:
+For each area you make it magic, Magic Areas does the following:
 
 1. Scans the area for all associated entities.
 2. Identifies which entities are valid **presence sensors** (see: [Presence Sensing](Presence-Sensing)).
@@ -14,7 +14,7 @@ This sensor reflects the **presence state** of the area:
 - When any presence entity enters a **presence state** (`on`, `home`, `playing`), the area is considered **occupied** (`on`).
 - Once all presence entities leave those states, Magic Areas waits for a short delay (configured via `Clear Timeout`) before marking the area as **clear** (`off`).
 
-> 🛠️ **Note:** Magic Areas only scans the Area Registry on startup or when the area is reloaded. If you add entities to an area after that, you’ll need to either restart Home Assistant or re-save the area’s config from the UI to refresh the scan.
+> 🛠️ **Note:** Magic Areas automatically listen for area changes on entities. Changing an entity's area will cause Magic Areas to reload.
 
 ## 🌙 Secondary States
 
