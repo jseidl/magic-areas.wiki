@@ -1,5 +1,3 @@
-Feature: Area Health
-
 The **Area Health** feature monitors the safety and integrity of an area by aggregating signals from critical sensor types—alerting you when something might be wrong.
 
 These sensors work similarly to [[aggregate|Aggregation]] binary sensors but specifically target key **health-related device classes**.
