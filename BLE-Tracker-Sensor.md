@@ -29,7 +29,7 @@ This feature is known to work with:
 
 - [Bermuda](https://github.com/agittins/bermuda) ✅
 - [ESPresence](https://espresense.com/) ⚠️ (dependent on consistent naming)
-- [Room Assistant](https://github.com/mKeRix/room-assistant) ⚠️
+- [Room Assistant](https://github.com/mKeRix/room-assistant) ⚠️ (untested, but should work)
 
 > 💬 Have another system that reports presence as area names or IDs? It’ll likely work too.
 
