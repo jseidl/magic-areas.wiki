@@ -5,7 +5,7 @@ Now let’s walk through how to set up your home with Magic Areas to make every 
 
 If you haven’t paid much attention to Home Assistant’s **Area Registry** before, now is the time!
 
-Go to **Settings > Areas** and make sure every room or zone in your home is represented as an area.
+Go to **Settings > Areas** and make sure every room or zone in your home is represented as an area. Since you're here, if your home is multi-story, configure the each Floor and assign areas to them.
 
 Once you’ve created your areas, go to **Settings > Devices & Services > Integrations**, click **+ Add Integration**, search for **Magic Areas**, and create a Magic Area for each of your defined areas.
 
@@ -15,7 +15,7 @@ After creating a Magic Area, go back to the **Integrations** page, find the Magi
 
 All options are available in the UI, and every setting includes a helpful description.
 
-> 💬 Not sure what a setting means? Join us on [Discord](https://discord.gg/tvaS4BG5)—we’d love to help!
+> 💬 Not sure what a setting means? Join us on [Discord](https://discord.gg/3yu2F7bSaT)—we’d love to help!
 
 ## 📥 Step 3: Include or Exclude Entities
 
@@ -39,7 +39,7 @@ After the basic configuration, you’ll be prompted to select which features you
 No worries! Try the following:
 
 - Visit our [[Troubleshooting]] guide
-- Join our [Discord server](https://discord.gg/tvaS4BG5) for real-time help
+- Join our [Discord server](https://discord.gg/3yu2F7bSaT) for real-time help
 - Or [open an issue](https://github.com/jseidl/hass-magic_areas/issues) on GitHub
 
 ---
