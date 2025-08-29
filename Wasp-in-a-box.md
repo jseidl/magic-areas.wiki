@@ -26,7 +26,11 @@ This ensures:
 - When leaving a room (motion still `on`, door opens), we **wait** before checking motion again.
 - When entering and closing the door, we must **trigger motion again after the delay** to confirm occupancy.
 
-> ✅ This avoids premature `clear` states and provides more reliable presence when entering or exiting enclosed rooms.
+> ✅ This avoids premature `clear` and deadlock (motion sensor still on when you leave the room and close the door behind you) states and provides more reliable presence when entering or exiting enclosed rooms.
+
+## ⏳ Wasp Timeout
+
+Motion sensors might flicker when doors are closed, causing a false-positive deadlock. Setting a Wasp timeout will force the wasp out of the box after a period (configurable) of inactivity.
 
 ## 📦 Sensor Types Used
 
