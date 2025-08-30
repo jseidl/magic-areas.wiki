@@ -1,5 +1,6 @@
 This feature creates aggregates for all `sensor` and `binary_sensor` in a given area according to their `device_class` and `unit_of_measurement` tuple.
 
+> [!NOTE] 
 > The entities are created with the following template `(binary_?)sensor.magic_areas_aggregates_{area}_aggregate_{device_class}`. An `_{unit_of_measurement}` suffix will be added if there are more than one `unit_of_measurement` for the same `device_class`.
 
 The feature has an `Aggregate Min Entities` parameter (defaulted to `2`) which will only create aggregate entities if the entity count for a given tuple is greater than this number. If you want aggregates to be always created, set this value to `1`.
