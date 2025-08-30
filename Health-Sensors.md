@@ -12,7 +12,8 @@ The Area Health feature combines the following `binary_sensor.device_class` type
 - `problem` – Generic problem indicators (e.g., device errors)
 - `safety` – General safety-related sensors
 
-> ⚠️ If you use the `moisture` device class for non-leak purposes, make sure to **exclude** those sensors manually to avoid false alarms.
+> [!CAUTION] 
+> If you use the `moisture` device class for non-leak purposes, make sure to **exclude** those sensors manually to avoid false alarms.
 
 These aggregated sensors are available per-area and supported in **meta-areas** like `Interior`, `Exterior`, or `Global`, giving you a comprehensive view of your home's status.
 
@@ -62,7 +63,8 @@ This automation:
 - Continues sending hourly reminders while the issue is unresolved.
 - Lists each affected area and the specific triggered sensors in the message.
 
-> 🗣️ **Tip:** If you’re using TTS notification service tied to an [Area-Aware Media Player](https://github.com/jseidl/hass-magic_areas/wiki/Area-Aware-Media-Player), you can add a `tts.notify_area_aware` service call in the `actions` block to **speak the warning aloud** in the appropriate area.
+> [!TIP] 
+> 🗣️ If you’re using TTS notification service tied to an [Area-Aware Media Player](https://github.com/jseidl/hass-magic_areas/wiki/Area-Aware-Media-Player), you can add a `tts.notify_area_aware` service call in the `actions` block to **speak the warning aloud** in the appropriate area.
 
 ## 💡 Why use Area Health?
 
@@ -70,4 +72,5 @@ This automation:
 - Avoid manually checking dozens of sensors—let Magic Areas watch them for you.
 - Build automations that respond to **area-level** issues, not just individual devices.
 
-> ✅ Tip: You can use individual area health sensors for room-level automations, or use meta-areas (like `Interior`) for whole-home monitoring.
+> [!TIP] 
+> You can use individual area health sensors for room-level automations, or use meta-areas (like `Interior`) for whole-home monitoring.
