@@ -4,7 +4,8 @@ The **Light Groups** feature in Magic Areas helps you organize and automate your
 
 At its simplest, this feature automatically creates a Home Assistant light group for each area using all `light` entities assigned to it.
 
-> ⚠️ No group will be created if there are no `light` entities in the area.
+> [!IMPORTANT]  
+> No group will be created if there are no `light` entities in the area.
 
 ## 🌈 Secondary Light Groups
 
@@ -19,6 +20,7 @@ Each of these groups—when populated—will automatically have their own dedica
 
 These groups can also be linked to an area's **secondary states** (e.g., `sleep`, `accented`, `extended`) for smarter automation based on context.
 
+> [!IMPORTANT] 
 > 🧠 To enable automation, turn on the `Light Control ($Area)` switch entity that Magic Areas creates for each instance.
 
 ## 🔁 Automatic Control
@@ -32,6 +34,7 @@ Magic Areas can **automatically turn lights on or off** based on:
 
 If you've configured a `dark` sensor for the area, lights will only turn on **when the area is both occupied _and_ dark**. Otherwise, lights will turn on anytime the area becomes occupied.
 
+> [!NOTE] 
 > ✅ If the area becomes dark **while already occupied**, lights will turn on immediately.
 
 #### Dark State Behavior Matrix
@@ -64,6 +67,7 @@ Each light group can be associated with one or more states that should trigger i
 - `accented`
 - Or any other defined secondary state
 
+> [!IMPORTANT] 
 > ❗Light group categories (Overhead, Accent, Task, Sleep) are **not automatically mapped** to states. For example, a "Sleep Light" does **not** turn on automatically during the `sleep` state unless you explicitly configure it to do so.
 
 💡 *If you want a light group to remain active across multiple states (e.g., `occupied` and `extended`), make sure to select all relevant states.*
