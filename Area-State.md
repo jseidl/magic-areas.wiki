@@ -14,7 +14,8 @@ This sensor reflects the **presence state** of the area:
 - When any presence entity enters a **presence state** (`on`, `home`, `playing`), the area is considered **occupied** (`on`).
 - Once all presence entities leave those states, Magic Areas waits for a short delay (configured via `Clear Timeout`) before marking the area as **clear** (`off`).
 
-> 🛠️ **Note:** Magic Areas automatically listen for area changes on entities. Changing an entity's area will cause Magic Areas to reload.
+> [!NOTE] 
+> Magic Areas automatically listen for area changes on entities. Changing an entity's area will cause Magic Areas to reload.
 
 ## 🌙 Secondary States
 
