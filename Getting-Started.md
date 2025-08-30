@@ -26,7 +26,8 @@ However, not all entities can be assigned to areas (e.g., those without a `uniqu
 - Use the `Include Entities` setting to manually assign unsupported entities to your Magic Area.
 - Use the `Exclude Entities` setting to remove entities from *all* Magic Areas features (useful if something is incorrectly triggering presence or behavior).
 
-> ℹ️ Note: Includes/excludes apply globally across all features. Feature-specific exclusions are not currently supported.
+> [!NOTE] 
+> Includes/excludes apply globally across all features. Feature-specific exclusions are not currently supported.
 
 ## ✨ Step 4: Enable Features
 
