@@ -63,17 +63,13 @@ Once enabled, Magic Areas will:
 - Automatically create a `binary_sensor.magic_areas_wiab_$area`  
 - Use it for **presence tracking** in that area
 
-## 💡 Tip
-
-Use this feature for **enclosed spaces** like:
-
-- Bathrooms 🚻
-- Bedrooms 🚪
-- Offices with doors 🧑‍💻
-- Garages
-- Laundry rooms ...
-
-It’s especially helpful in areas where **door activity strongly implies entrance/exit**.
+> [!TIP]
+> Use this feature for **enclosed spaces** like:
+> - Bathrooms 🚻
+> - Bedrooms 🚪
+> - Offices with doors 🧑‍💻
+> - Garages
+> - Laundry rooms ...
 
 ---
 
