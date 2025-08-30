@@ -8,11 +8,13 @@ This is especially useful for:
 
 Instead of broadcasting audio throughout your home, this feature ensures messages are **only played where someone is present**.
 
-> ✅ Works great with [Home Assistant Alerts](https://www.home-assistant.io/integrations/alert/) and other notification automations.
+> [!TIP] 
+> Works great with [Home Assistant Alerts](https://www.home-assistant.io/integrations/alert/) and other notification automations.
 
 ## 🎛️ Configuration Options
 
-> ⚠️ This feature must be **enabled per area**. If an area has it disabled, it will not participate in media routing—even if it's occupied.
+> [!IMPORTANT] 
+> This feature must be **enabled per area**. If an area has it disabled, it will not participate in media routing—even if it's occupied.
 
 ### 🔊 Notification Devices
 
