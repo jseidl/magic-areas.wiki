@@ -23,7 +23,7 @@ Wasp in a Box forces the sensor **off** during a "box event" (i.e., door/garage 
 
 This ensures:
 
-- When leaving a room (motion still `on`, door opens), we **wait** before checking motion again.
+- When leaving a room (motion still `on`, door opens), we **wait** before checking motion again, in case the door is closed before the motion sensor clears.
 - When entering and closing the door, we must **trigger motion again after the delay** to confirm occupancy.
 
 > ✅ This avoids premature `clear` and deadlock (motion sensor still on when you leave the room and close the door behind you) states and provides more reliable presence when entering or exiting enclosed rooms.
