@@ -28,6 +28,9 @@ This ensures:
 
 > ✅ This avoids premature `clear` and deadlock (motion sensor still on when you leave the room and close the door behind you) states and provides more reliable presence when entering or exiting enclosed rooms.
 
+> [!IMPORTANT]  
+> To tune the delay, trigger your motion sensor and immediately leave, see how long it takes to clear. Repeat this test multiple times and average out the results. Add a few seconds to be safe.
+
 ## ⏳ Wasp Timeout
 
 Motion sensors might flicker when doors are closed, causing a false-positive deadlock. Setting a Wasp timeout will force the wasp out of the box after a period (configurable) of inactivity.
